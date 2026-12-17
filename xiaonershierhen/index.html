@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小女儿十二很可爱自愿的_亲子成长记录_家庭陪伴日记</title>
+<meta name="description" content="小女儿十二很可爱自愿的：记录十二岁小女孩的日常成长、亲子陪伴与家庭温情，分享可复用的成长陪伴方法与生活观察。">
+<meta name="keywords" content="小女儿,十二岁,可爱,亲子成长,家庭陪伴">
+<meta name="author" content="小女儿十二很可爱自愿的">
+<meta property="og:title" content="小女儿十二很可爱自愿的_亲子成长记录_家庭陪伴日记">
+<meta property="og:description" content="记录十二岁小女孩的日常成长、亲子陪伴与家庭温情，分享可复用的成长陪伴方法与生活观察。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f7e;
+  --brand-dark:#1f4b56;
+  --brand-light:#e3f1f3;
+  --accent:#e58a5b;
+  --accent-light:#fdf0e8;
+  --ink:#1d2b30;
+  --ink-soft:#4d636a;
+  --line:#d7e3e6;
+  --bg:#fafcfc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,75,86,.08);
+  --shadow-hover:0 12px 34px rgba(31,75,86,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .3vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;font-size:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-light);color:var(--brand-dark)}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;color:var(--brand-dark);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:14px;height:14px;border-radius:50% 50% 50% 2px;
+  background:linear-gradient(135deg,var(--accent),var(--brand));display:inline-block;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.42rem .75rem;font-weight:600;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.42rem .72rem;border-radius:999px;
+  color:var(--ink-soft);font-weight:600;font-size:.94rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* ---------- 通用容器 ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);background:var(--accent-light);
+  padding:.24rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h1{font-size:clamp(1.9rem,1.2rem + 3vw,3.1rem);line-height:1.25;margin:0 0 .9rem;letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,1.05rem + 1.4vw,2.05rem);line-height:1.35;margin:0 0 .7rem;color:var(--brand-dark)}
+h3{font-size:clamp(1.05rem,1rem + .4vw,1.28rem);margin:0 0 .5rem;color:var(--ink)}
+p{margin:0 0 1rem;color:var(--ink-soft)}
+.lead{font-size:clamp(1rem,.95rem + .35vw,1.14rem);color:var(--ink-soft)}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(1000px 460px at 88% -10%,var(--brand-light),transparent 62%),
+    radial-gradient(760px 420px at 4% 108%,var(--accent-light),transparent 60%),
+    var(--bg);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  max-width:1180px;margin:0 auto;padding:0 1.1rem;
+  display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(1.5rem,3vw,3rem);align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.84rem;font-weight:700;padding:.36rem .8rem;border-radius:999px;
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.68rem 1.35rem;
+  font-weight:700;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow-hover);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-hover);
+  background:var(--brand-light);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.5rem 1.1rem .9rem;
+  background:linear-gradient(to top,rgba(20,42,48,.78),transparent);
+  color:#fff;font-size:.86rem;line-height:1.6;
+}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.8rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem .9rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.4rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand)}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.85rem;font-size:1.05rem;
+}
+.card p:last-child{margin-bottom:0}
+.card .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.9rem}
+.tag{
+  font-size:.76rem;font-weight:600;color:var(--brand-dark);background:var(--brand-light);
+  padding:.16rem .6rem;border-radius:999px;
+}
+
+/* ---------- 成长记录（带筛选） ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem .95rem;font-weight:600;font-size:.9rem;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.diary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.diary{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.diary:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.diary img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.diary-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.diary-meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em;margin-bottom:.35rem}
+.diary h3{font-size:1.05rem;margin-bottom:.45rem}
+.diary p{font-size:.92rem;margin-bottom:.9rem}
+.diary-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;flex-wrap:wrap}
+.like-btn,.fav-btn,.copy-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;font-weight:600;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#c2622f}
+.fav-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.copy-btn.copied{background:#e8f6ee;border-color:#7cc39a;color:#256b45}
+.no-result{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;
+}
+
+/* ---------- 陪伴方法（时间线/列表） ---------- */
+.method-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.method-list li{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:var(--radius);padding:1.05rem 1.2rem;box-shadow:var(--shadow);
+  transition:border-color .2s,transform .2s;
+}
+.method-list li:hover{border-left-color:var(--accent);transform:translateX(4px)}
+.method-list h3{font-size:1.03rem;margin-bottom:.3rem}
+.method-list p{margin:0;font-size:.93rem}
+
+/* ---------- 两栏文字 ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.split.reverse > .split-text{order:2}
+.split figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-hover);background:var(--brand-light);
+}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.split figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .85rem;background:#fff}
+
+/* ---------- 问答 ---------- */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-weight:700;color:var(--brand-dark);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-weight:900}
+.faq-item[open] .faq-q .arrow{transform:rotate(90deg)}
+.faq-a{padding:0 1.15rem 1.05rem;color:var(--ink-soft);font-size:.94rem}
+.faq-a p{margin:0}
+
+/* ---------- 订阅/报名 ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  box-shadow:var(--shadow-hover);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.88)}
+.form-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.form-row input{
+  flex:1 1 240px;border:0;border-radius:999px;padding:.78rem 1.1rem;font-size:.95rem;
+  color:var(--ink);background:#fff;
+}
+.form-row input::placeholder{color:#8aa0a7}
+.form-row .btn-primary{background:var(--accent);color:#fff}
+.form-row .btn-primary:hover{background:#cf7647}
+.form-msg{font-size:.88rem;color:#fff;min-height:1.4em;margin-top:.7rem;font-weight:600}
+
+/* ---------- 页脚 ---------- */
+.site-footer{
+  background:var(--ink);color:#c9d8dc;padding:2.4rem 0 1.6rem;margin-top:1rem;
+}
+.site-footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{color:#a9bcc1;font-size:.9rem;margin:0 0 .6rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c9d8dc;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.copy-line{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#8fa5ab;text-align:center;
+}
+
+/* ---------- 回到顶部 & Toast ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.15rem;
+  box-shadow:var(--shadow-hover);display:grid;place-items:center;z-index:60;
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.62rem 1.15rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;z-index:80;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:var(--shadow-hover);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .grid-3,.diary-grid{grid-template-columns:repeat(2,1fr)}
+  .site-footer .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem .8rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .sec-head{margin-bottom:1.5rem}
+  .grid-3,.grid-2,.diary-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split.reverse > .split-text{order:0}
+  .stats{grid-template-columns:1fr 1fr}
+  .site-footer .wrap{grid-template-columns:1fr}
+  section{padding:2.1rem 0}
+  .card{padding:1.1rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .btn{padding:.6rem 1.05rem;font-size:.92rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="小女儿十二很可爱自愿的 首页">小女儿十二很可爱自愿的</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" data-nav>认识我们</a></li>
+        <li><a href="#diary" data-nav>成长记录</a></li>
+        <li><a href="#methods" data-nav>陪伴方法</a></li>
+        <li><a href="#story" data-nav>家庭故事</a></li>
+        <li><a href="#faq" data-nav>常见问答</a></li>
+        <li><a href="#join" data-nav>加入同行</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle" style="padding-top:clamp(2.6rem,7vw,5rem)">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-badge">🎈 十二岁成长记录 · 家庭陪伴计划</span>
+        <h1 id="heroTitle">小女儿十二很可爱自愿的，我们把她的每一天认真写下</h1>
+        <p class="lead">
+          十二岁，是一个刚刚学会自己拿主意、又仍然需要大人兜底的年纪。小女儿十二很可爱自愿的，
+          说的是她愿意把课堂笔记、早晨的闹钟、周末的骑行、失败的烘焙和小小的秘密，都讲给我们听。
+          这里没有夸大其词的成长学，只有一份持续更新的陪伴档案：她怎么想、我们怎么听、一家人如何把日子过得有滋有味。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#diary">查看成长记录</a>
+          <a class="btn btn-ghost" href="#methods">阅读陪伴方法</a>
+        </div>
+        <div class="stats" aria-label="陪伴数据">
+          <div class="stat"><b>12</b><span>岁成长节点</span></div>
+          <div class="stat"><b>148</b><span>篇日常记录</span></div>
+          <div class="stat"><b>3</b><span>代家人参与</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1000&q=70"
+             alt="十二岁小女孩在窗边安静的阅读时刻，阳光落在书页上" width="1000" height="750" loading="eager">
+        <figcaption>周末上午九点，小女儿十二很可爱自愿的，自己挑了一本读完第一章后主动复述给我们听。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 认识我们 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">ABOUT</span>
+        <h2 id="aboutTitle">一页写给十二岁的说明书</h2>
+        <p class="lead">我们相信，所谓可爱并不是摆拍的姿态，而是她愿意承担自己的选择，并在选择之后保留一份坦诚。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="ico" aria-hidden="true">01</span>
+          <h3>她为什么“自愿”</h3>
+          <p>整理书架的那天，小女儿十二很可爱自愿的，把自己读完的旧书分成“能借给同学”“要自己留”“可以送给表妹”三摞。我们没有替她决定，只提醒她考虑借出去的书可能会被折角。她想了想，笑着说：“那我在扉页写一句话，提醒他们别折。”这份自愿，来自被尊重的经验。</p>
+          <div class="tags"><span class="tag">自主决定</span><span class="tag">责任感</span></div>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">02</span>
+          <h3>可爱是可以被记录的</h3>
+          <p>她的可爱，多半出现在一些不重要的瞬间：把数学草稿纸折成了三角形箭囊，给阳台上的薄荷起了名字，晚上练琴时把最后一个音弹得很轻，然后回头问我们“这样是不是更有结束的感觉”。我们把这类片段写下来，是因为它们比考试成绩更能说明一个孩子正在如何认识世界。</p>
+          <div class="tags"><span class="tag">日常观察</span><span class="tag">细节记录</span></div>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">03</span>
+          <h3>一家人共同完成的档案</h3>
+          <p>这份记录不是一个人的。父亲负责周六的骑行和修理自行车，母亲负责烘焙、衣物与情绪话题，外婆负责在视频通话里讲她年轻时的事。我们轮流在表格里补一句当天的观察，月末再一起读一遍，常常会在同一段话里看到彼此忽略的角度。</p>
+          <div class="tags"><span class="tag">家庭协作</span><span class="tag">月度复盘</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成长记录 -->
+  <section id="diary" aria-labelledby="diaryTitle" style="background:linear-gradient(180deg,#fff,var(--bg))">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">GROWING DIARY</span>
+        <h2 id="diaryTitle">小女儿十二很可爱自愿的 · 最近成长记录</h2>
+        <p class="lead">按主题筛选你想看的片段：学习、生活、兴趣、家庭。每条记录都可以点赞、收藏或复制链接，方便你回头再读。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="成长记录主题筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="study">学习</button>
+        <button class="filter-btn" data-filter="life">生活</button>
+        <button class="filter-btn" data-filter="hobby">兴趣</button>
+        <button class="filter-btn" data-filter="family">家庭</button>
+      </div>
+
+      <div class="diary-grid" id="diaryGrid">
+
+        <article class="diary" data-cat="study">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=70"
+               alt="小女孩在书桌前整理数学错题本的场景" width="800" height="500" loading="lazy">
+          <div class="diary-body">
+            <p class="diary-meta">12月1日 · 学习</p>
+            <h3>错题本第三版：她自己设计了颜色规则</h3>
+            <p>这一次，小女儿十二很可爱自愿的，决定不再按章节整理错题，而是按“错误原因”涂色：红色代表粗心，蓝色代表概念没懂，绿色代表思路对但写太久。两周下来，她发现自己的蓝色格子变少了，红色格子却一直存在，于是主动把每天的口算时间延长了五分钟。</p>
+            <div class="diary-actions">
+              <button class="like-btn" data-likes="37">♥ <span>37</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn" data-id="diary-1">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="diary" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=70"
+               alt="清晨的早餐桌上摆着牛奶与煎蛋，母女正在准备上学" width="800" height="500" loading="lazy">
+          <div class="diary-body">
+            <p class="diary-meta">11月28日 · 生活</p>
+            <h3>早晨五分钟：她掌勺，我打下手</h3>
+            <p>从这周起，早餐由她来安排。她说想试试“单手打蛋”，结果前两个蛋壳都掉进了碗里。我们没有批评，只把蛋壳挑出来，然后她重新打了两个。小女儿十二很可爱自愿的，后来在冰箱上贴了一张值班表，把周二和周四写成“我负责”，字迹很用力。</p>
+            <div class="diary-actions">
+              <button class="like-btn" data-likes="52">♥ <span>52</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn" data-id="diary-2">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="diary" data-cat="hobby">
+          <img src="https://images.unsplash.com/photo-1485579149621-3123dd979885?auto=format&fit=crop&w=800&q=70"
+               alt="小女孩在客厅练习钢琴，手指落在琴键上" width="800" height="500" loading="lazy">
+          <div class="diary-body">
+            <p class="diary-meta">11月24日 · 兴趣</p>
+            <h3>练琴二十分钟，她给自己录了音</h3>
+            <p>最近她不去管“弹得对不对”，而是把自己弹的片段录下来，边听边改。她说有一个小节“听起来像在赶路”，于是放慢了一半速度练习。小女儿十二很可爱自愿的，愿意花时间琢磨一件小事，这比比赛名次更值得写进记录。</p>
+            <div class="diary-actions">
+              <button class="like-btn" data-likes="28">♥ <span>28</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn" data-id="diary-3">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="diary" data-cat="family">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=70"
+               alt="一家三口在公园散步，孩子跑在父母前面" width="800" height="500" loading="lazy">
+          <div class="diary-body">
+            <p class="diary-meta">11月20日 · 家庭</p>
+            <h3>周日下午的“家庭会议”，只开二十分钟</h3>
+            <p>我们用手机计时，每人说三件事：这周很开心的事、有点难的事、希望别人帮忙的事。轮到小女儿十二很可爱自愿的，她说希望爸爸在她说学校事情的时候不要接电话。爸爸当场把手机调成了静音。会议结束后，她负责把结论写在客厅的小白板上。</p>
+            <div class="diary-actions">
+              <button class="like-btn" data-likes="64">♥ <span>64</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn" data-id="diary-4">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="diary" data-cat="study">
+          <img src="https://images.unsplash.com/photo-1517971129774-8a2b38fa128e?auto=format&fit=crop&w=800&q=70"
+               alt="孩子在图书馆书架间挑选书籍" width="800" height="500" loading="lazy">
+          <div class="diary-body">
+            <p class="diary-meta">11月16日 · 学习</p>
+            <h3>图书馆一小时，她只借了两本书</h3>
+            <p>我们约定每次最多借两本。小女儿十二很可爱自愿的，在书架前站了很久，最后挑了一本关于植物的图解书和一本短篇小说集。她说：“书拿太多，我会焦虑。”回家的路上她已经翻完了小说集的三分之一，还在地铁上给同学发消息讨论结局。</p>
+            <div class="diary-actions">
+              <button class="like-btn" data-likes="33">♥ <span>33</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn" data-id="diary-5">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="diary" data-cat="hobby">
+          <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=70"
+               alt="女孩在海边踩着浪花奔跑，手中拿着一只小桶" width="800" height="500" loading="lazy">
+          <div class="diary-body">
+            <p class="diary-meta">11月12日 · 兴趣</p>
+            <h3>海边三小时：她画了一张潮间带地图</h3>
+            <p>退潮时，她带着小本子在沙滩上走过来走过去，记录哪里有小螃蟹、哪里能捡到贝壳。回家后她凭记忆画成一张简图，标上“禁止踩踏区”。这份自发的观察，比任何布置的作业都更让她投入。她说以后想把这张图做成班级自然角的说明牌。</p>
+            <div class="diary-actions">
+              <button class="like-btn" data-likes="41">♥ <span>41</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn" data-id="diary-6">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 陪伴方法 -->
+  <section id="methods" aria-labelledby="methodsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">METHODS</span>
+        <h2 id="methodsTitle">可复用的五条陪伴方法</h2>
+        <p class="lead">这些方法都来自我们自己的摸索，不保证适合每个家庭，但确实让我们和小女儿十二很可爱自愿的，关系更轻松了一些。</p>
+      </div>
+      <ul class="method-list">
+        <li>
+          <h3>方法一：把“你愿不愿意”放到提问的最前面</h3>
+          <p>过去我们习惯问“要不要去练琴”，她说“不要”之后又会被我们劝说，久而久之她会觉得提问只是在走形式。现在我们把问题改成“你愿意今天练十五分钟，还是明天练三十分钟”，她选完就照做。选择权真实存在时，孩子的配合度会明显提高，这是小女儿十二很可爱自愿的这件事最基本的做法。</p>
+        </li>
+        <li>
+          <h3>方法二：用固定的“安静十分钟”代替说教</h3>
+          <p>当情绪上来时，我们不急着讲道理，而是约定各自坐十分钟。她会在本子上写几行字，我们就在阳台浇花。十分钟后再谈，话题往往已经从“谁错了”变成“下次怎么办”。这十分钟不是惩罚，而是让双方都能从情绪里出来。</p>
+        </li>
+        <li>
+          <h3>方法三：让家务有明确归属，而不是“帮妈妈做”</h3>
+          <p>“帮我倒个垃圾”会让孩子觉得自己是帮手；“这是你的任务，每周二和周五”会让孩子觉得自己是家庭的一份子。我们把晾衣服、处理厨余和给绿植浇水分配给她，完成之后不额外给奖励，只说一句“谢谢你，今天家里很整洁”。</p>
+        </li>
+        <li>
+          <h3>方法四：兴趣不设考核，但要留出真实的时间</h3>
+          <p>她喜欢的东西我们很少追问“有没有用”。每周固定留出一块不被打扰的时间，让她自己决定做什么：拼模型、抄歌词、看纪录片都行。小女儿十二很可爱自愿的，愿意把时间花在好奇的事物上，这本身就是一种能力。</p>
+        </li>
+        <li>
+          <h3>方法五：家庭里的信息要透明</h3>
+          <p>搬家、换学校、家里预算的变化，我们都会以她能理解的方式告诉她。她要的不是全部细节，而是“有人愿意跟我讲清楚”。透明带来的安全感，让她在面对变化时少了许多猜测和不安。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 家庭故事 -->
+  <section id="story" aria-labelledby="storyTitle" style="background:linear-gradient(180deg,var(--bg),#fff)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">OUR STORY</span>
+        <h2 id="storyTitle">从一句“我自己来”开始的家庭故事</h2>
+        <p class="lead">十二岁前后最明显的变化，是她开始频繁说“我自己来”。我们把这些变化整理成三个小故事。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:2.4rem">
+        <div class="split-text">
+          <h3>第一个故事：第一次独自去书店</h3>
+          <p>
+            那天她要去三条街外的书店取预订的书。我们给她一部旧手机，约定每天固定时间段报平安。
+            她出门前反复检查了背包、钥匙和路线图，回来时手里拎着书，还顺路买了一支笔。
+            晚饭时她说，过马路的时候其实有点紧张，但“绿灯的时间刚好够”。
+            小女儿十二很可爱自愿的，愿意尝试独自完成一件小事，从这之后我们对距离的定义也松了一些。
+          </p>
+          <p>我们没有夸她“长大了”，只认真听完了她的描述，然后把那支笔放进了公共笔筒。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70"
+               alt="书店里整齐摆放的书架，女孩背着书包站在过道中" width="900" height="720" loading="lazy">
+          <figcaption>书店的窄过道，她站在那儿比较了两本书的目录才决定。</figcaption>
+        </figure>
+      </div>
+
+      <div class="split reverse">
+        <div class="split-text">
+          <h3>第二个故事：一份被退回的值日表</h3>
+          <p>
+            她在班级里画了一张值日表，用不同颜色标注了每位同学的负责区域。交上去之后，老师建议她改成文字版，
+            因为有些同学分不清颜色。她有点泄气，晚上坐在桌前改了很久。
+            我们只问了她一句：“你觉得颜色是你表的意义吗？”她想了想，说不是，意义是每个人都知道自己该做什么。
+            第二天她交了一版更简单的名单，老师在旁边画了一个小小的星号。
+          </p>
+          <p>小女儿十二很可爱自愿的，把这件事讲给我们听的时候，语气里已经没有了委屈，只剩一点点得意。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70"
+               alt="教室黑板前的小学生正在写下自己的名字" width="900" height="720" loading="lazy">
+          <figcaption>教室里的黑板报换了新材料，她负责画分隔线。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">家长常问的几个问题</h2>
+        <p class="lead">以下问答整理自我们和身边家庭交流时的真实提问，回答基于自身经历，仅供参考。</p>
+      </div>
+
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary class="faq-q">孩子十二岁，突然不太愿意和家长说话了怎么办？<span class="arrow" aria-hidden="true">❯</span></summary>
+          <div class="faq-a"><p>先别急着追问。可以从“不看她眼睛”的场合开始，比如一起洗碗、散步或坐车时聊天，压力会小很多。也可以把你想说的话写在便签上贴在她房门边。小女儿十二很可爱自愿的，主动开口往往是在她感到安全、且不被评价的时候。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">兴趣班应该报几个？<span class="arrow" aria-hidden="true">❯</span></summary>
+          <div class="faq-a"><p>我们家的做法是同时不超过两个，并且保留至少一段完全空白的时间。孩子需要有无聊的时刻，才能自己长出想法。数量少一点，学得深一点，比周周赶场更能维持长期兴趣。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">怎么判断“自愿”是不是被引导出来的？<span class="arrow" aria-hidden="true">❯</span></summary>
+          <div class="faq-a"><p>一个简单的检验办法：给她一个完全相反的选择，看她是否敢说出口。如果她说出不同的意见而没有被批评或者被反复劝说，那她的“自愿”才是真的。引导可以有，但一定要给对方留出拒绝的空间。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">成长记录要记到什么程度？<span class="arrow" aria-hidden="true">❯</span></summary>
+          <div class="faq-a"><p>我们只记录三类内容：她表达出的想法、家庭共同经历的事、以及事后能回看的变化。不评价“好不好”，不写需要保密的内容。每月偶尔让她自己读一遍，如果她有不想公开的片段，我们会整条移除。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">十二岁孩子的屏幕时间怎么约定？<span class="arrow" aria-hidden="true">❯</span></summary>
+          <div class="faq-a"><p>我们把规则写成双方都签字的纸条：工作日晚上不超过四十分钟，周末每天不超过九十分钟，睡前把设备放在客厅充电。规则不是父母单方面定的，她也提出过“周末如果外出就可以不用算时长”，我们讨论后同意了这一条。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <span class="kicker" style="background:rgba(255,255,255,.16);color:#fff">NEWSLETTER</span>
+        <h2 id="joinTitle">订阅每月一封《成长陪伴简报》</h2>
+        <p>每月末我们整理一次家庭复盘：这个月孩子学会了什么、我们做对了什么、下个月想试什么。填写邮箱即可订阅，我们不会发送广告，也可以随时取消。</p>
+        <form class="form-row" id="subForm" novalidate>
+          <label class="sr-only" for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="email" name="email" type="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h4>小女儿十二很可爱自愿的</h4>
+      <p>一个普通家庭的成长记录站。我们相信，记录不是为了展示，而是为了更好地看见身边的人。</p>
+      <p>关键词：小女儿、十二岁、可爱、亲子成长、家庭陪伴。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <ul>
+        <li><a href="#about">认识我们</a></li>
+        <li><a href="#diary">成长记录</a></li>
+        <li><a href="#methods">陪伴方法</a></li>
+        <li><a href="#story">家庭故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与说明</h4>
+      <ul>
+        <li><a href="#join">订阅简报</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+        <li><a href="#diary">查看最新记录</a></li>
+        <li><a href="#methods">阅读陪伴方法</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy-line">© 2026 小女儿十二很可爱自愿的 · 亲子成长记录与家庭陪伴日记 · 内容均为原创整理</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小女儿十二很可爱自愿的",
+  "url": "https://example.com/",
+  "description": "记录十二岁小女孩的日常成长、亲子陪伴与家庭温情，分享可复用的成长陪伴方法与生活观察。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "小女儿十二很可爱自愿的",
+    "description": "家庭成长记录与亲子陪伴内容站点"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/#diary",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 主题筛选 ---------- */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var diaries = Array.prototype.slice.call(document.querySelectorAll('.diary'));
+  var grid = document.getElementById('diaryGrid');
+  var emptyNote = document.createElement('p');
+  emptyNote.className = 'no-result';
+  emptyNote.textContent = '这个主题下暂时没有新的记录，换个分类看看，或者稍后再来。';
+
+  function applyFilter(cat){
+    var shown = 0;
+    diaries.forEach(function(d){
+      var match = (cat === 'all' || d.getAttribute('data-cat') === cat);
+      d.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    if(shown === 0){
+      if(!document.body.contains(emptyNote)) grid.appendChild(emptyNote);
+    } else if(document.body.contains(emptyNote)){
+      grid.removeChild(emptyNote);
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      applyFilter(btn.getAttribute('data-filter'));
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制链接 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+    var span = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var num = parseInt(span.textContent, 10);
+      span.textContent = liked ? num + 1 : num - 1;
+      if(liked){
+        var current = parseInt(span.textContent, 10);
+        showToast(current >= base + 1 ? '已点赞，感谢你的共鸣' : '已取消点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏，方便随时回看' : '已取消收藏');
+    });
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-id');
+      var url = window.location.origin + window.location.pathname + '#' + id;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          btn.classList.add('copied');
+          btn.textContent = '✓ 已复制';
+          showToast('链接已复制，可以分享给家人');
+          setTimeout(function(){
+            btn.classList.remove('copied');
+            btn.textContent = '🔗 复制链接';
+          }, 1800);
+        }).catch(function(){
+          fallbackCopy(url);
+          btn.classList.add('copied');
+          btn.textContent = '✓ 已复制';
+          showToast('链接已复制');
+          setTimeout(function(){
+            btn.classList.remove('copied');
+            btn.textContent = '🔗 复制链接';
+          }, 1800);
+        });
+      } else {
+        fallbackCopy(url);
+        btn.classList.add('copied');
+        btn.textContent = '✓ 已复制';
+        showToast('链接已复制');
+        setTimeout(function(){
+          btn.classList.remove('copied');
+          btn.textContent = '🔗 复制链接';
+        }, 1800);
+      }
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var form = document.getElementById('subForm');
+  var email = document.getElementById('email');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    if(!v){
+      formMsg.textContent = '请先填写邮箱地址，我们再发送简报。';
+      email.focus();
+      return;
+    }
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      formMsg.textContent = '邮箱格式看起来不太对，请检查一下。';
+      email.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功！每月一封成长陪伴简报，将发送到 ' + v + '。';
+    showToast('订阅成功，感谢你的关注');
+    form.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  function updateTop(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      window.requestAnimationFrame(updateTop);
+      ticking = true;
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- FAQ：只展开一个（可选增强） ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    item.addEventListener('toggle', function(){
+      if(item.open){
+        faqItems.forEach(function(other){
+          if(other !== item && other.open) other.open = false;
+        });
+      }
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
