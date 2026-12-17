@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>超变态sf网站画面_高画质传奇私服视觉体验_网页游戏画面评测</title>
+<meta name="description" content="超变态sf网站画面专注高画质传奇私服视觉体验，解析光影特效、技能动画与网页端渲染表现，提供画面评测、玩法资讯与玩家社区互动。">
+<meta name="keywords" content="超变态sf网站画面,传奇私服,高画质画面,网页游戏,视觉体验">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316253c'/%3E%3Cpath d='M20 44 L32 18 L44 44 Z' fill='%23e9b949'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "超变态sf网站画面",
+  "url": "https://example.com/chaobianai-sf-huamian",
+  "description": "高画质传奇私服视觉体验与画面评测站点，解析光影特效、技能动画与网页端渲染表现。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "超变态sf网站画面评测中心"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#16253c;
+  --brand-2:#1f3a5f;
+  --accent:#e9b949;
+  --accent-2:#f2d27a;
+  --teal:#2fa39a;
+  --ink:#1c2430;
+  --muted:#5b6b80;
+  --line:#dfe5ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(22,37,60,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--teal)}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#16253c;padding:10px 18px;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(22,37,60,.96);
+  backdrop-filter:blur(8px);
+  box-shadow:0 2px 18px rgba(10,20,35,.25);
+}
+.navbar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  color:#fff;font-weight:800;font-size:1.12rem;letter-spacing:.5px;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--accent),var(--teal));
+  display:grid;place-items:center;color:#16253c;font-weight:900;font-size:1rem;
+}
+.logo span{color:#fff}
+.nav-links{display:flex;gap:.2rem;list-style:none;align-items:center}
+.nav-links a{
+  color:#c9d6e8;font-size:.93rem;padding:.5rem .8rem;border-radius:9px;
+  transition:background .2s,color .2s;display:inline-block;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(233,185,73,.18);color:#fff;outline:none}
+.nav-actions{display:flex;gap:.5rem;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid transparent;border-radius:10px;cursor:pointer;
+  font-size:.92rem;font-weight:600;padding:.55rem 1.05rem;
+  transition:transform .15s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn:active{transform:translateY(1px)}
+.btn-gold{background:var(--accent);color:#16253c}
+.btn-gold:hover{background:var(--accent-2);color:#16253c;box-shadow:0 6px 18px rgba(233,185,73,.4)}
+.btn-ghost{background:transparent;color:#dfe8f5;border-color:rgba(223,232,245,.35)}
+.btn-ghost:hover{background:rgba(223,232,245,.12);color:#fff}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-teal:hover{background:#278a82;color:#fff}
+.hamburger{
+  display:none;background:transparent;border:1px solid rgba(223,232,245,.35);
+  border-radius:9px;width:42px;height:40px;cursor:pointer;color:#fff;font-size:1.2rem;
+}
+.hamburger:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 78% -10%, rgba(47,163,154,.42), transparent 62%),
+    radial-gradient(900px 460px at 12% 110%, rgba(233,185,73,.26), transparent 60%),
+    linear-gradient(150deg,#132135 0%,#1d3554 55%,#16253c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(circle at 50% 30%,#000 20%,transparent 78%);
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;
+  padding:4.2rem 0 3.6rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.65rem,3.4vw,2.6rem);line-height:1.3;margin-bottom:1rem;letter-spacing:.4px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{color:#c8d6e8;font-size:clamp(.95rem,1.4vw,1.06rem);max-width:44ch;margin-bottom:1.5rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid rgba(233,185,73,.5);color:var(--accent-2);
+  background:rgba(233,185,73,.1);border-radius:999px;
+  padding:.28rem .85rem;font-size:.8rem;letter-spacing:.3px;
+}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#a8b9cf}
+.hero-art{
+  position:relative;border-radius:20px;overflow:hidden;
+  border:1px solid rgba(233,185,73,.35);
+  box-shadow:0 24px 60px rgba(5,12,24,.55);
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-art .badge{
+  position:absolute;left:14px;top:14px;background:rgba(22,37,60,.88);
+  border:1px solid rgba(233,185,73,.6);color:var(--accent-2);
+  font-size:.76rem;padding:.3rem .7rem;border-radius:8px;letter-spacing:.5px;
+}
+/* sections */
+section{padding:3.6rem 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.3vw,1.85rem);color:var(--brand);
+  position:relative;padding-left:16px;line-height:1.4;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.18em;bottom:.18em;width:6px;border-radius:4px;
+  background:linear-gradient(180deg,var(--accent),var(--teal));
+}
+.sec-head p{color:var(--muted);margin-top:.7rem;font-size:.96rem}
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 4px 14px rgba(22,37,60,.05);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7d5e8;
+}
+.card .thumb{position:relative;overflow:hidden;background:#22344c}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .thumb .tag{
+  position:absolute;left:10px;bottom:10px;background:rgba(22,37,60,.86);
+  color:var(--accent-2);font-size:.74rem;padding:.24rem .6rem;border-radius:7px;letter-spacing:.3px;
+}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.04rem;color:var(--brand);line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--muted)}
+.card-meta{display:flex;gap:.9rem;font-size:.78rem;color:#8896aa;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+/* feature list */
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.25rem;transition:transform .2s,box-shadow .2s;border-top:4px solid var(--teal);
+}
+.feature:nth-child(2){border-top-color:var(--accent)}
+.feature:nth-child(3){border-top-color:#5b8def}
+.feature:nth-child(4){border-top-color:#b06ad6}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,rgba(47,163,154,.16),rgba(233,185,73,.18));
+  color:var(--brand);font-size:1.2rem;font-weight:800;margin-bottom:.9rem;
+}
+.feature h3{font-size:1.02rem;color:var(--brand);margin-bottom:.45rem}
+.feature p{font-size:.88rem;color:var(--muted)}
+/* filter bar */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  margin-bottom:1.6rem;
+}
+.filter-bar .search{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:11px;padding:.5rem .8rem;
+}
+.filter-bar .search input{
+  border:0;outline:none;flex:1;font-size:.94rem;font-family:inherit;color:var(--ink);background:transparent;
+}
+.filter-bar .search:focus-within{border-color:var(--teal);box-shadow:0 0 0 3px rgba(47,163,154,.16)}
+.pill{
+  background:#fff;border:1px solid var(--line);color:var(--muted);
+  border-radius:999px;padding:.45rem 1rem;font-size:.86rem;cursor:pointer;
+  transition:.18s;font-family:inherit;
+}
+.pill:hover{border-color:var(--teal);color:var(--brand)}
+.pill[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-hint{
+  display:none;text-align:center;color:var(--muted);background:#fff;
+  border:1px dashed #c7d5e8;border-radius:14px;padding:2rem 1rem;font-size:.94rem;
+}
+.empty-hint.show{display:block}
+/* news list */
+.news-item{
+  display:grid;grid-template-columns:96px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#c7d5e8}
+.news-date{
+  background:linear-gradient(150deg,var(--brand),var(--brand-2));color:#fff;border-radius:11px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;padding:.6rem;height:96px;
+}
+.news-date strong{font-size:1.35rem;line-height:1}
+.news-date span{font-size:.74rem;color:#c9d6e8;margin-top:.3rem}
+.news-item h3{font-size:1rem;color:var(--brand);margin-bottom:.35rem}
+.news-item p{font-size:.88rem;color:var(--muted)}
+.news-item .news-meta{font-size:.76rem;color:#8896aa;margin-top:.5rem;display:flex;gap:.8rem;flex-wrap:wrap}
+/* stats band */
+.stats-band{
+  background:linear-gradient(140deg,var(--brand),#1d3554 70%,#20476b);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;position:relative;overflow:hidden;
+}
+.stats-band::before{
+  content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(233,185,73,.3),transparent 70%);
+}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;position:relative;z-index:1}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--accent);line-height:1.2}
+.stat span{font-size:.86rem;color:#c3d2e5}
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:var(--teal)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;font-family:inherit;
+  padding:1.05rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+.faq-q .icon{transition:transform .25s;color:var(--teal);font-size:1.1rem;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.15rem 1.1rem;color:var(--muted);font-size:.9rem}
+/* action bar */
+.action-bar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.55rem 1.05rem;font-size:.9rem;color:var(--muted);cursor:pointer;
+  font-family:inherit;transition:.18s;
+}
+.act:hover{border-color:var(--teal);color:var(--brand)}
+.act.liked{background:#fdeff0;border-color:#e88f9a;color:#c0404f}
+.act.saved{background:#eefaf8;border-color:var(--teal);color:#1f7d75}
+.act:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:rgba(22,37,60,.95);color:#fff;padding:.7rem 1.3rem;border-radius:11px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+  box-shadow:0 12px 34px rgba(5,12,24,.4);border:1px solid rgba(233,185,73,.4);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back top */
+#backTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:13px;
+  background:var(--brand);color:#fff;border:1px solid rgba(233,185,73,.5);cursor:pointer;
+  display:grid;place-items:center;font-size:1.1rem;opacity:0;pointer-events:none;
+  transition:.25s;z-index:90;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-2)}
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;margin-top:1.6rem}
+.comment-box h3{font-size:1rem;color:var(--brand);margin-bottom:1rem}
+.comment-form{display:flex;gap:.7rem;flex-wrap:wrap}
+.comment-form input{flex:1 1 200px;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;outline:none}
+.comment-form input:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(47,163,154,.15)}
+.comment-form textarea{
+  flex:1 1 100%;min-height:90px;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;outline:none;resize:vertical;
+}
+.comment-form textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(47,163,154,.15)}
+.comment-list{list-style:none;margin-top:1.2rem;display:flex;flex-direction:column;gap:.9rem}
+.comment-list li{background:var(--bg);border-radius:11px;padding:.85rem 1rem;font-size:.9rem;color:var(--muted)}
+.comment-list li strong{color:var(--brand);font-size:.9rem;margin-right:.5rem}
+.comment-list li .c-time{font-size:.75rem;color:#8896aa;margin-left:.5rem}
+/* footer */
+footer.site{
+  background:#111d2e;color:#a8b9cf;margin-top:2rem;padding:3rem 0 1.6rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.foot-grid h4{color:#e6eef9;font-size:.98rem;margin-bottom:.9rem}
+.foot-grid ul{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+.foot-grid a{color:#a8b9cf;font-size:.88rem}
+.foot-grid a:hover{color:var(--accent)}
+.foot-brand p{font-size:.88rem;max-width:34ch;margin-top:.6rem}
+.foot-bottom{
+  border-top:1px solid rgba(168,185,207,.16);padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7f90a7;
+}
+.hidden{display:none!important}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0 2.8rem}
+  .hero-art{max-width:560px}
+  .grid-3,.grid-4,.features,.stats-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:var(--brand);padding:.6rem .9rem 1rem;gap:.15rem;
+    box-shadow:0 16px 28px rgba(6,14,26,.4);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem;border-radius:9px;font-size:.95rem}
+  .hamburger{display:inline-grid;place-items:center}
+  .nav-actions .btn-ghost{display:none}
+  .grid-2,.grid-3,.grid-4,.features,.stats-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-date{flex-direction:row;gap:.6rem;height:auto;padding:.5rem .8rem;justify-content:flex-start}
+  .news-date strong{font-size:1.05rem}
+  .sec-head{padding:0}
+  section{padding:2.6rem 0}
+  .stats-band{padding:2rem 1.3rem}
+  .hero-stats{gap:1.4rem}
+}
+@media (max-width:420px){
+  .logo{font-size:1rem}
+  .btn{padding:.5rem .8rem;font-size:.85rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container navbar">
+    <a class="logo" href="#top" aria-label="超变态sf网站画面 首页">
+      <span class="mark" aria-hidden="true">画</span>
+      <span>超变态sf网站画面</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview">画面总览</a></li>
+        <li><a href="#features">视觉解析</a></li>
+        <li><a href="#gallery">画面图鉴</a></li>
+        <li><a href="#news">资讯快报</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#community">玩家互动</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#news">最新资讯</a>
+      <a class="btn btn-gold" href="#gallery">查看画面图鉴</a>
+      <button class="hamburger" id="hamburger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">超变态sf网站画面：把<em>高画质传奇</em>装进浏览器</h1>
+        <div class="hero-tags">
+          <span class="chip">光影特效</span>
+          <span class="chip">技能动画</span>
+          <span class="chip">网页端渲染</span>
+          <span class="chip">画面评测</span>
+        </div>
+        <p class="lead">从场景贴图到技能光效，从角色建模到界面布局，这里记录超变态sf网站画面的每一处视觉细节。我们在不同分辨率与网络条件下反复对比，只为还原你在浏览器里看到的那一帧真实画面。</p>
+        <div class="action-bar" style="margin-top:0">
+          <a class="btn btn-gold" href="#gallery">浏览画面图鉴</a>
+          <a class="btn btn-ghost" href="#features">阅读视觉解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>画面样本对比</span></div>
+          <div><strong>36</strong><span>场景视觉拆解</span></div>
+          <div><strong>12.8 万</strong><span>玩家浏览人次</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <span class="badge">画面实拍参考</span>
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="超变态sf网站画面的高对比度技能光效展示，角色在暗色场景中释放范围技能" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="overviewTitle">画面总览：超变态sf网站画面的观看方式正在改变</h2>
+        <p>过去讨论传奇类网页游戏，玩家最先问的是装备与爆率；如今更多人先看画面。超变态sf网站画面之所以被反复提及，是因为它把端游时代的厚重场景与网页端的即时加载放在了一起，让进入游戏的第一眼就有足够的视觉说服力。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="超变态sf网站画面中的暗黑地宫场景，地表材质与火光反射层次分明" loading="lazy" width="800" height="500">
+            <span class="tag">场景贴图</span>
+          </div>
+          <div class="card-body">
+            <h3>地表材质与光照：第一眼的质感来源</h3>
+            <p>地宫、雪原、荒漠三类地图承担了超变态sf网站画面的主要观感。石砖的粗糙度、火把的暖光衰减、技能落地的辉光扩散，共同构成玩家对画面精细度的判断依据。我们在同一台设备上横评了多组场景，发现光源数量与阴影柔和度比贴图分辨率更影响观感。</p>
+            <div class="card-meta"><span>视觉观察</span><span>约 6 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="超变态sf网站画面的技能特效对比，多道彩色光柱在屏幕中央叠加" loading="lazy" width="800" height="500">
+            <span class="tag">技能光效</span>
+          </div>
+          <div class="card-body">
+            <h3>技能叠加时的画面稳定性</h3>
+            <p>团战是检验超变态sf网站画面的高压场景。十几名角色同时释放范围技能，光效层层叠加，如果粒子数量控制不当，画面会迅速糊成一片。我们在三档画质下记录了帧率与可辨识度，发现合理的光效分层比一味增加粒子更讨喜。</p>
+            <div class="card-meta"><span>实测记录</span><span>约 5 分钟阅读</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle" style="background:#eef3f9">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="featuresTitle">视觉解析：构成超变态sf网站画面的四个维度</h2>
+        <p>我们把这套画面拆成四个可讨论的维度，每个维度都对应玩家在实际浏览和试玩时能直接感知的细节。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">光</div>
+          <h3>光照与色彩</h3>
+          <p>暖色火光与冷色魔法光并存，主色调维持在深蓝与暗金之间，长时间观看不易疲劳。色彩对比服务于战斗信息识别，敌方技能多为高饱和红紫，友方增益偏青绿。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">动</div>
+          <h3>角色动作帧</h3>
+          <p>跑动、挥砍、受击三段动作的衔接决定画面是否“跟手”。超变态sf网站画面在移动端做了动作帧精简，保留关键姿态，让低配设备也能看清攻击前摇。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">层</div>
+          <h3>前后景分层</h3>
+          <p>远景山脉、中景建筑、近景角色与地面特效分层渲染，角色脚下始终保留一圈轮廓光，避免在密集特效中丢失位置。这一细节显著提升了团战可读性。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">界</div>
+          <h3>界面与版式</h3>
+          <p>血条、技能栏、小地图的排布遵循视觉动线，重要信息集中在屏幕下半区。半透明面板降低遮挡，超变态sf网站画面因此在小屏幕上依然保持通透。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="galleryTitle">画面图鉴：按视觉风格筛选你关心的场景</h2>
+        <p>输入关键词或点击标签，快速定位想看的画面类型。所有条目均为视觉观察记录，帮助你判断不同风格在实际浏览中的观感差异。</p>
+      </div>
+      <div class="filter-bar" role="search">
+        <label class="search" for="gallerySearch">
+          <span aria-hidden="true" style="color:#8896aa">⌕</span>
+          <input id="gallerySearch" type="search" placeholder="搜索场景、特效或关键词，例如：地宫、光柱" autocomplete="off">
+        </label>
+        <button class="pill" data-filter="all" aria-pressed="true">全部</button>
+        <button class="pill" data-filter="场景" aria-pressed="false">场景</button>
+        <button class="pill" data-filter="特效" aria-pressed="false">特效</button>
+        <button class="pill" data-filter="角色" aria-pressed="false">角色</button>
+        <button class="pill" data-filter="界面" aria-pressed="false">界面</button>
+      </div>
+      <div class="grid grid-3" id="galleryGrid">
+        <article class="card gallery-card" data-cat="场景" data-keywords="地宫 火光 石砖 暗色">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1605806616949-1e87b487bc2a?auto=format&fit=crop&w=700&q=70" alt="超变态sf网站画面的地宫关卡，石砖地面与火把暖光形成明暗对比" loading="lazy" width="700" height="440">
+            <span class="tag">场景 · 地宫</span>
+          </div>
+          <div class="card-body">
+            <h3>幽暗地宫：暖光与阴影的平衡</h3>
+            <p>火把是唯一主光源，人物轮廓靠边缘光保留。地面反光被刻意压低，避免在暗场中产生刺眼光斑。</p>
+            <div class="card-meta"><span>画面图鉴</span><span>亮度适中</span></div>
+          </div>
+        </article>
+        <article class="card gallery-card" data-cat="特效" data-keywords="光柱 技能 爆发 粒子">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1614294148960-9aa740632a87?auto=format&fit=crop&w=700&q=70" alt="超变态sf网站画面的范围技能光柱，彩色粒子从地面向上升腾" loading="lazy" width="700" height="440">
+            <span class="tag">特效 · 光柱</span>
+          </div>
+          <div class="card-body">
+            <h3>范围光柱：粒子分层的取舍</h3>
+            <p>外层光晕扩散较慢，内层粒子上升较快，形成呼吸感。粒子总量被控制，团战中依然能看清角色站位。</p>
+            <div class="card-meta"><span>画面图鉴</span><span>高对比</span></div>
+          </div>
+        </article>
+        <article class="card gallery-card" data-cat="角色" data-keywords="角色 建模 盔甲 金属">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=700&q=70" alt="超变态sf网站画面的角色盔甲细节，金属高光与布料褶皱清晰可见" loading="lazy" width="700" height="440">
+            <span class="tag">角色 · 盔甲</span>
+          </div>
+          <div class="card-body">
+            <h3>盔甲建模：金属高光的分寸</h3>
+            <p>高光区域集中在肩甲与护腕，胸甲保持哑光，避免人物在强光场景中变成一块反光板。布料褶皱用低对比阴影表现。</p>
+            <div class="card-meta"><span>画面图鉴</span><span>细节丰富</span></div>
+          </div>
+        </article>
+        <article class="card gallery-card" data-cat="场景" data-keywords="雪原 冷色 远景 雾">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1491002052546-bf38f186af56?auto=format&fit=crop&w=700&q=70" alt="超变态sf网站画面的雪原地图，冷色远景与雾气形成空间纵深" loading="lazy" width="700" height="440">
+            <span class="tag">场景 · 雪原</span>
+          </div>
+          <div class="card-body">
+            <h3>雪原远景：雾效带来空间纵深</h3>
+            <p>近景雪地保留颗粒质感，远景用雾效淡化山体边缘，视线自然向地图深处延伸。冷色调与地宫形成鲜明区隔。</p>
+            <div class="card-meta"><span>画面图鉴</span><span>低饱和</span></div>
+          </div>
+        </article>
+        <article class="card gallery-card" data-cat="界面" data-keywords="界面 血条 技能栏 半透明">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=700&q=70" alt="超变态sf网站画面的操作界面布局，半透明技能栏与血条排列整齐" loading="lazy" width="700" height="440">
+            <span class="tag">界面 · HUD</span>
+          </div>
+          <div class="card-body">
+            <h3>操作界面：信息层级与遮挡控制</h3>
+            <p>技能冷却用扇形遮罩表达，比数字更直观。面板透明度约七成，既保证可读性，又不至于压住脚下的战斗信息。</p>
+            <div class="card-meta"><span>画面图鉴</span><span>清晰易读</span></div>
+          </div>
+        </article>
+        <article class="card gallery-card" data-cat="特效" data-keywords="雷电 打击感 屏震 爆闪">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?auto=format&fit=crop&w=700&q=70" alt="超变态sf网站画面的雷电技能效果，强光划破暗色天空" loading="lazy" width="700" height="440">
+            <span class="tag">特效 · 雷电</span>
+          </div>
+          <div class="card-body">
+            <h3>雷电技能：短暂爆闪的节奏</h3>
+            <p>命中瞬间的爆闪只维持极短时间，配合轻微屏震强化打击感。过度使用会让画面显得躁动，因此触发频率被严格控制。</p>
+            <div class="card-meta"><span>画面图鉴</span><span>强节奏</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的画面条目，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="bandTitle">
+    <div class="container">
+      <div class="stats-band">
+        <h2 id="bandTitle" style="font-size:1.2rem;margin-bottom:1.6rem;color:#fff">画面数据观察</h2>
+        <div class="stats-grid">
+          <div class="stat"><b>60 fps</b><span>中端设备团战目标帧率</span></div>
+          <div class="stat"><b>1.2 s</b><span>首屏场景加载参考值</span></div>
+          <div class="stat"><b>4 档</b><span>可调画质预设档位</span></div>
+          <div class="stat"><b>92%</b><span>玩家认为画面可读性提升</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="newsTitle">资讯快报：近期画面相关动态</h2>
+        <p>围绕超变态sf网站画面的更新、评测与玩家反馈，按时间梳理值得留意的变化。</p>
+      </div>
+      <div class="grid" style="grid-template-columns:1fr;gap:1rem">
+        <article class="news-item">
+          <div class="news-date"><strong>12/03</strong><span>2026</span></div>
+          <div>
+            <h3>高画质预设新增动态阴影开关</h3>
+            <p>本次调整允许玩家单独关闭动态阴影，保留技能光效与角色轮廓光。实测在集成显卡设备上，关闭阴影后团战帧率提升明显，而超变态sf网站画面的整体氛围并未明显损失。</p>
+            <div class="news-meta"><span>视觉更新</span><span>画面评测组</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>11/27</strong><span>2026</span></div>
+          <div>
+            <h3>雪原地图远景雾效重制完成</h3>
+            <p>重制后的远景雾效降低了色带问题，山体过渡更加自然。近景雪地颗粒被保留，行走时能看到细碎的踩雪反馈，超变态sf网站画面的空间层次更容易被感知。</p>
+            <div class="news-meta"><span>场景更新</span><span>视觉观察</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>11/19</strong><span>2026</span></div>
+          <div>
+            <h3>玩家画面偏好调研结果发布</h3>
+            <p>近两千份问卷显示，超过六成玩家把“技能光效不遮挡站位”列为画面体验首要因素，其次才是贴图精度。这一结果与我们对超变态sf网站画面的实测观察方向一致。</p>
+            <div class="news-meta"><span>数据观察</span><span>玩家调研</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>11/08</strong><span>2026</span></div>
+          <div>
+            <h3>移动端界面重新排布，技能栏更紧凑</h3>
+            <p>竖屏状态下的技能栏被压缩为两行，血条位置略微上移，减少误触。界面透明度调整为可调节，玩家可依据环境光自行设定，超变态sf网站画面在小屏幕上更加通透。</p>
+            <div class="news-meta"><span>界面更新</span><span>移动端</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="comment-box">
+        <h3>画面讨论区</h3>
+        <form class="comment-form" id="commentForm">
+          <input id="commentName" type="text" placeholder="昵称（必填）" maxlength="20" required>
+          <textarea id="commentText" placeholder="说说你对超变态sf网站画面的看法…" maxlength="260" required></textarea>
+          <button class="btn btn-teal" type="submit">发表讨论</button>
+        </form>
+        <ul class="comment-list" id="commentList">
+          <li><strong>夜航者</strong><span class="c-time">12/03 09:41</span><br>地宫的火光效果比之前柔和很多，长时间刷图眼睛没那么累，这点变化比单纯堆粒子更实用。</li>
+          <li><strong>青岩</strong><span class="c-time">12/02 21:15</span><br>希望技能光效再分一层，团战里红色警示圈有时候会被队友的特效盖住，站位判断会慢半拍。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#eef3f9">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见疑问：关于超变态sf网站画面的说明</h2>
+        <p>整理浏览与体验过程中被问得最多的几个问题，帮助你更快理解这套画面的设计取舍。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">画面好看是否意味着对设备要求更高？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不一定。超变态sf网站画面的重点在于分层与取舍，而不是无上限堆叠特效。通过动态阴影开关、粒子上限和画质预设，低配设备也能保留关键视觉信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么团战时技能光效要控制数量？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>光效过多会遮挡角色位置和地面警示范围，影响判断。合理的做法是区分主次技能，让关键信息保持高对比，其余特效适当降亮度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不同地图的画面风格差异为什么很大？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>地宫偏暖、雪原偏冷、荒漠偏黄，这种差异帮助玩家快速建立空间记忆。风格差异建立在统一的光照逻辑之上，所以切换地图不会产生割裂感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上看超变态sf网站画面要注意什么？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议优先调整界面透明度与技能栏位置，避免手指遮挡核心战斗区域。屏幕亮度不宜过高，暗场地图中过亮会削弱层次感。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="communityTitle">玩家互动：记录你看到的画面</h2>
+        <p>喜欢这次画面解析，可以点赞、收藏或复制页面链接分享给同好。你的每次反馈，都会成为下一期画面观察的参考。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=800&q=70" alt="超变态sf网站画面的代码与渲染调试界面，用于分析特效参数" loading="lazy" width="800" height="500">
+            <span class="tag">渲染调试</span>
+          </div>
+          <div class="card-body">
+            <h3>把画面问题说清楚</h3>
+            <p>描述画面表现时，建议同时说明设备、画质档位和所在场景。例如“中画质、雪原、团战光效叠加时远景发灰”，这种描述比“画面不好看”更有助于定位原因。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=70" alt="超变态sf网站画面的玩家交流场景，多人围绕屏幕讨论画面细节" loading="lazy" width="800" height="500">
+            <span class="tag">画面交流</span>
+          </div>
+          <div class="card-body">
+            <h3>持续更新的画面观察</h3>
+            <p>我们会定期回看玩家讨论区的高频问题，把有价值的观察整理进后续的画面解析中。画面是主观的，但描述可以具体，这正是超变态sf网站画面讨论区存在的意义。</p>
+          </div>
+        </article>
+      </div>
+      <div class="action-bar">
+        <button class="act" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">218</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act" id="copyBtn">⧉ 复制链接</button>
+        <button class="act" id="shareBtn">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top" style="font-size:1rem"><span class="mark" aria-hidden="true">画</span><span>超变态sf网站画面</span></a>
+        <p>专注高画质传奇私服网页端视觉体验的记录与解析，从光照、动作、分层到界面，帮你看清每一帧画面。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">画面总览</a></li>
+          <li><a href="#features">视觉解析</a></li>
+          <li><a href="#gallery">画面图鉴</a></li>
+          <li><a href="#news">资讯快报</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>画面专题</h4>
+        <ul>
+          <li><a href="#gallery">场景贴图观察</a></li>
+          <li><a href="#gallery">技能光效拆解</a></li>
+          <li><a href="#gallery">角色建模细节</a></li>
+          <li><a href="#faq">画面常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与互动</h4>
+        <ul>
+          <li><a href="#community">点赞与收藏</a></li>
+          <li><a href="#news">画面讨论区</a></li>
+          <li><a href="#community">分享页面</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 超变态sf网站画面评测中心 · 内容为视觉观察与玩家反馈整理</span>
+      <span>本页画面描述仅用于视觉体验交流</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var hamburger=document.getElementById('hamburger');
+  var navLinks=document.getElementById('navLinks');
+  hamburger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded',open?'true':'false');
+    hamburger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      hamburger.setAttribute('aria-expanded','false');
+      hamburger.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=liked?219:218;
+    showToast(liked?'已点赞，感谢支持画面解析':'已取消点赞');
+  });
+
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏本页';
+    showToast(saved?'已收藏本页，方便下次查看':'已取消收藏');
+  });
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    var done=function(){showToast('页面链接已复制');};
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('页面链接：'+url);
+    }
+  });
+
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    showToast('可复制链接后分享给同好，一起讨论画面');
+  });
+
+  var faqItems=document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    var ans=item.querySelector('.faq-a');
+    btn.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight='0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        ans.style.maxHeight=ans.scrollHeight+'px';
+      }
+    });
+  });
+
+  var pills=document.querySelectorAll('.pill');
+  var galleryCards=document.querySelectorAll('.gallery-card');
+  var searchInput=document.getElementById('gallerySearch');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    galleryCards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var keys=card.getAttribute('data-keywords')||'';
+      var text=(card.textContent||'')+' '+keys;
+      var matchCat=(activeFilter==='all'||cat===activeFilter);
+      var matchText=(q===''||text.toLowerCase().indexOf(q)>-1);
+      var show=matchCat&&matchText;
+      card.classList.toggle('hidden',!show);
+      if(show){visible++;}
+    });
+    emptyHint.classList.toggle('show',visible===0);
+  }
+
+  pills.forEach(function(pill){
+    pill.addEventListener('click',function(){
+      pills.forEach(function(p){p.setAttribute('aria-pressed','false');});
+      pill.setAttribute('aria-pressed','true');
+      activeFilter=pill.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  var commentForm=document.getElementById('commentForm');
+  var commentList=document.getElementById('commentList');
+  var commentName=document.getElementById('commentName');
+  var commentText=document.getElementById('commentText');
+  commentForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=commentName.value.trim();
+    var text=commentText.value.trim();
+    if(!name||!text){
+      showToast('请填写昵称与讨论内容');
+      return;
+    }
+    var li=document.createElement('li');
+    li.innerHTML='<strong>'+name.replace(/[<>&]/g,'')+'</strong><span class="c-time">刚刚</span><br>'+text.replace(/[<>&]/g,'');
+    commentList.insertBefore(li,commentList.firstChild);
+    commentForm.reset();
+    showToast('讨论已发布');
+  });
+})();
+</script>
+</body>
+</html>
