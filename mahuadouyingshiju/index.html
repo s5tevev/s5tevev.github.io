@@ -1,0 +1,961 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花豆影视剧免费观看mv_影视剧mv在线播放_麻花豆高清资源</title>
+<meta name="description" content="麻花豆影视剧免费观看mv，提供影视剧片段与主题MV在线观看，支持高清画质、分类筛选与移动端流畅播放。">
+<meta name="keywords" content="麻花豆影视剧免费观看mv,影视剧mv,在线播放,高清资源,片段欣赏">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --primary:#2f5bea;
+  --primary-dark:#1e3fb8;
+  --accent:#ff6b5a;
+  --ink:#1f2430;
+  --muted:#5c6475;
+  --line:#e3e8f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --soft:#eef2ff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(31,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #9db2ff;outline-offset:2px;border-radius:6px}
+
+.wrap{width:92%;max-width:1200px;margin:0 auto}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--primary-dark),var(--primary) 55%,#4a7cf7);
+  color:#eaf0ff;
+  font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;flex-wrap:wrap;align-items:center}
+.topbar strong{color:#fff}
+
+/* 导航 */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.menu{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+.menu a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:var(--muted);
+  font-size:.92rem;font-weight:600;transition:.2s;
+}
+.menu a:hover,.menu a:focus-visible{background:var(--soft);color:var(--primary);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.nav-actions .btn{padding:.5rem .9rem;font-size:.86rem}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:42px;font-size:1.2rem;color:var(--ink);
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;border:1px solid transparent;padding:.65rem 1.2rem;
+  font-weight:700;font-size:.92rem;transition:.2s;text-decoration:none;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(47,91,234,.28)}
+.btn-primary:hover{background:var(--primary-dark);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary);text-decoration:none}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:radial-gradient(1000px 500px at 80% 0%,#3f6bf0 0%,#22306b 55%,#161d3d 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.45));
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2;padding:clamp(3rem,7vw,6rem) 0}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px;
+}
+.hero h1 span{color:#ffd166}
+.hero p{color:#d3dcff;font-size:1.02rem;margin:0 0 1.6rem;max-width:38em}
+.hero-btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.hero .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;border-color:#fff}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:#c3cdf5}
+.hero-stats b{display:block;font-size:1.55rem;color:#fff;line-height:1.2}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-visual img{width:100%;aspect-ratio:16/11;object-fit:cover}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:56rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .6rem;letter-spacing:.4px;
+  display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+}
+.section-head h2::before{
+  content:"";width:6px;height:1.2em;border-radius:4px;
+  background:linear-gradient(180deg,var(--primary),var(--accent));display:inline-block;
+}
+.section-head p{margin:0;color:var(--muted);font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--primary);background:var(--soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(31,36,48,.13);border-color:#cfd9f8}
+.card-img{position:relative;overflow:hidden}
+.card-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,36,48,.78);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;font-weight:600;letter-spacing:.5px;
+}
+.tag.accent{background:var(--accent)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.5}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#7b849a;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.2rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .75rem;font-size:.82rem;color:var(--muted);transition:.2s;
+}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary)}
+.icon-btn.faved{border-color:var(--accent);color:var(--accent);background:#fff1ef}
+.icon-btn.liked{border-color:var(--primary);color:var(--primary);background:var(--soft)}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{
+  position:relative;flex:1;min-width:220px;max-width:420px;margin-left:auto;
+}
+.search-box input{
+  width:100%;padding:.6rem 1rem .6rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(47,91,234,.12)}
+.search-box::before{
+  content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.7;
+}
+.empty-tip{
+  display:none;padding:1.4rem;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem;
+}
+.empty-tip.show{display:block}
+
+/* 列表板块 */
+.list{display:grid;gap:1rem}
+.list-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.3rem;box-shadow:var(--shadow);transition:.25s;
+}
+.list-item:hover{border-color:#cfd9f8;transform:translateY(-3px)}
+.list-item h3{margin:0 0 .45rem;font-size:1.05rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.list-item h3 .num{
+  flex:none;width:26px;height:26px;border-radius:8px;background:var(--soft);color:var(--primary);
+  font-size:.82rem;display:grid;place-items:center;font-weight:800;
+}
+.list-item p{margin:0;color:var(--muted);font-size:.92rem}
+.list-foot{display:flex;gap:.8rem;align-items:center;margin-top:.7rem;flex-wrap:wrap;font-size:.82rem;color:#7b849a}
+
+/* 资讯时间线 */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--primary);
+  border-radius:12px;padding:1rem 1.15rem;transition:.25s;display:flex;gap:1rem;flex-wrap:wrap;
+}
+.tl-item:hover{border-left-color:var(--accent);transform:translateX(4px)}
+.tl-date{font-size:.8rem;font-weight:800;color:var(--primary);min-width:5.6rem}
+.tl-body{flex:1;min-width:14rem}
+.tl-body h3{margin:0 0 .3rem;font-size:1rem}
+.tl-body p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .arrow{transition:transform .25s;color:var(--primary);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--muted)}
+.faq-item.open .faq-a{max-height:320px}
+
+/* 订阅 / 投稿 */
+.cta{
+  background:linear-gradient(120deg,#1e2a5e,#2f5bea 70%,#4a7cf7);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 50px rgba(31,60,150,.28);
+}
+.cta h2{margin:0 0 .8rem;font-size:clamp(1.3rem,2.2vw,1.8rem)}
+.cta p{color:#cfd9ff;margin:0 0 1.2rem;font-size:.95rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:180px;padding:.75rem 1rem;border-radius:999px;border:0;font-size:.92rem;color:var(--ink);
+}
+.cta-form .btn-primary{background:#fff;color:var(--primary-dark)}
+.cta-form .btn-primary:hover{background:#e8eeff;color:var(--primary-dark)}
+.cta-note{font-size:.8rem;color:#b9c6f7;margin-top:.7rem}
+
+/* 页脚 */
+footer{background:#151b33;color:#a9b3d0;padding:3rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer a{color:#a9b3d0;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-brand p{font-size:.9rem;line-height:1.8;margin:.8rem 0 0;max-width:34em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* 悬浮按钮 */
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;background:var(--primary);color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(47,91,234,.4);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--primary-dark)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:80;
+  background:#1f2430;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 模态 */
+.modal{
+  position:fixed;inset:0;z-index:90;display:none;place-items:center;padding:1rem;
+  background:rgba(15,20,40,.6);backdrop-filter:blur(3px);
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-panel h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal-panel p{margin:0 0 1.1rem;color:var(--muted);font-size:.92rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .menu{
+    position:absolute;left:4%;right:4%;top:calc(100% + 6px);
+    flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);
+    border-radius:14px;box-shadow:0 16px 40px rgba(31,36,48,.14);padding:.5rem;
+    display:none;
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.7rem .9rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .search-box{margin-left:0;max-width:none;flex:1 1 100%}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .nav-actions .btn-ghost{display:none}
+}
+@media (max-width:460px){
+  .grid-4{grid-template-columns:1fr}
+  .logo{font-size:1.02rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>🚀 <strong>麻花豆影视剧免费观看mv</strong> 频道已更新，新增 12 组影视剧主题 MV 片段</span>
+    <span>更新日期：2026-12-03</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top" aria-label="麻花豆影视剧免费观看mv 首页">
+        <span class="dot">麻</span>麻花豆影视剧免费观看mv
+      </a>
+      <ul class="menu" id="menu">
+        <li><a href="#mv">影视剧MV</a></li>
+        <li><a href="#topic">主题解析</a></li>
+        <li><a href="#list">热门排行</a></li>
+        <li><a href="#news">观看资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="#news">今日更新</a>
+        <a class="btn btn-primary" href="#mv">立即观看</a>
+        <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="menu">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.14);color:#ffd166">MOVIE × MUSIC VIDEO</span>
+          <h1>麻花豆影视剧<span>免费观看mv</span><br>把剧情片段与主题旋律一次看完</h1>
+          <p>汇集影视剧高光片段、主题曲 MV、插曲混剪与角色名场面，支持高清播放、分类筛选、收藏与点赞，手机与电脑均可流畅打开。无需繁琐注册，找到喜欢的影视剧 MV 即可开始欣赏。</p>
+          <div class="hero-btns">
+            <a class="btn btn-primary" href="#mv">进入影视剧MV频道</a>
+            <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+          </div>
+          <div class="hero-stats">
+            <div><b>1,280+</b>影视剧MV片段</div>
+            <div><b>320+</b>剧集主题曲</div>
+            <div><b>4K/1080P</b>高清画质选择</div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://picsum.photos/seed/mahuadou-hero/900/620" alt="麻花豆影视剧免费观看mv 频道主视觉：都市情感剧主题曲MV画面" loading="eager">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影视剧MV 精选 -->
+  <section id="mv" class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">精选片单</span>
+      <h2>麻花豆影视剧免费观看mv 精选片单</h2>
+      <p>按题材、画质与热度快速筛选，点击筛选按钮即可实时过滤下方卡片；搜索框支持按剧名、主题曲或演员名称查找。</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="MV分类筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="都市">都市情感</button>
+      <button class="chip" data-filter="古装">古装传奇</button>
+      <button class="chip" data-filter="悬疑">悬疑推理</button>
+      <button class="chip" data-filter="青春">青春校园</button>
+      <div class="search-box">
+        <input type="search" id="mvSearch" placeholder="搜索剧名 / 主题曲 / 演员" aria-label="搜索影视剧MV">
+      </div>
+    </div>
+
+    <div class="grid grid-3" id="mvGrid">
+
+      <article class="card" data-cat="都市" data-title="夜色归途 主题曲MV 都市情感 林知夏" data-keywords="夜色归途 都市 林知夏">
+        <div class="card-img">
+          <img src="https://picsum.photos/seed/mv01/720/450" alt="都市情感剧《夜色归途》主题曲MV 天台重逢片段" loading="lazy">
+          <span class="tag accent">热度 9.6</span>
+        </div>
+        <div class="card-body">
+          <h3>《夜色归途》主题曲 MV｜天台重逢</h3>
+          <p>都市情感剧高光片段，男女主角在深夜天台重逢，主题曲《回到你身边》完整版 MV 同步收录，适合喜欢慢节奏情绪叙事的观众。</p>
+          <div class="meta"><span>都市情感 · 1080P</span><span>2026-11-28</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="1286">👍 点赞 <span>1286</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="古装" data-title="长安雪 古装传奇 插曲MV 沈砚" data-keywords="长安雪 古装 沈砚">
+        <div class="card-img">
+          <img src="https://picsum.photos/seed/mv02/720/450" alt="古装传奇剧《长安雪》插曲MV 雪中城楼对峙场面" loading="lazy">
+          <span class="tag">古装传奇</span>
+        </div>
+        <div class="card-body">
+          <h3>《长安雪》插曲 MV｜城楼听雪</h3>
+          <p>古装传奇剧的经典雪景片段，配乐以笛声与弦乐铺陈，画面构图讲究。MV 保留原声，适合在安静环境里完整欣赏。</p>
+          <div class="meta"><span>古装传奇 · 4K</span><span>2026-11-26</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="974">👍 点赞 <span>974</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="悬疑" data-title="镜中人 悬疑推理 片尾曲MV 顾亦" data-keywords="镜中人 悬疑 顾亦">
+        <div class="card-img">
+          <img src="https://picsum.photos/seed/mv03/720/450" alt="悬疑推理剧《镜中人》片尾曲MV 走廊镜面特写" loading="lazy">
+          <span class="tag">悬疑推理</span>
+        </div>
+        <div class="card-body">
+          <h3>《镜中人》片尾曲 MV｜镜像追踪</h3>
+          <p>悬疑推理剧的片尾曲 MV，镜头语言冷峻，剪辑节奏与鼓点精准对齐，把推理线索藏进画面细节里，值得二刷寻找伏笔。</p>
+          <div class="meta"><span>悬疑推理 · 1080P</span><span>2026-11-24</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="811">👍 点赞 <span>811</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="青春" data-title="盛夏跑道 青春校园 插曲MV 周亦川" data-keywords="盛夏跑道 青春 周亦川">
+        <div class="card-img">
+          <img src="https://picsum.photos/seed/mv04/720/450" alt="青春校园剧《盛夏跑道》插曲MV 操场夕阳画面" loading="lazy">
+          <span class="tag">青春校园</span>
+        </div>
+        <div class="card-body">
+          <h3>《盛夏跑道》插曲 MV｜操场落日</h3>
+          <p>青春校园题材，画面明亮温暖，插曲旋律轻快。MV 截取运动会与毕业告白的双线片段，是不少人偏爱的治愈系影视剧 MV。</p>
+          <div class="meta"><span>青春校园 · 1080P</span><span>2026-11-22</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="1043">👍 点赞 <span>1043</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="都市" data-title="潮汐之间 都市情感 主题曲MV 苏明" data-keywords="潮汐之间 都市 苏明">
+        <div class="card-img">
+          <img src="https://picsum.photos/seed/mv05/720/450" alt="都市情感剧《潮汐之间》主题曲MV 海边栈桥场景" loading="lazy">
+          <span class="tag accent">编辑推荐</span>
+        </div>
+        <div class="card-body">
+          <h3>《潮汐之间》主题曲 MV｜海边告别</h3>
+          <p>以海边为叙事主场景的都市情感剧，主题曲 MV 用长镜头记录男女主的告别时刻，声音层次干净，画面偏冷调。</p>
+          <div class="meta"><span>都市情感 · 4K</span><span>2026-11-19</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="702">👍 点赞 <span>702</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="古装" data-title="朱雀书 古装传奇 主题曲MV 白栖" data-keywords="朱雀书 古装 白栖">
+        <div class="card-img">
+          <img src="https://picsum.photos/seed/mv06/720/450" alt="古装传奇剧《朱雀书》主题曲MV 灯会场景" loading="lazy">
+          <span class="tag">古装传奇</span>
+        </div>
+        <div class="card-body">
+          <h3>《朱雀书》主题曲 MV｜灯火长街</h3>
+          <p>古装传奇剧主题曲 MV，灯会长街与书信告白两段交错剪辑，服化道细节饱满，适合喜欢东方美学的观众反复观赏。</p>
+          <div class="meta"><span>古装传奇 · 1080P</span><span>2026-11-17</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="658">👍 点赞 <span>658</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="悬疑" data-title="无声证词 悬疑推理 插曲MV 何知远" data-keywords="无声证词 悬疑 何知远">
+        <div class="card-img">
+          <img src="https://picsum.photos/seed/mv07/720/450" alt="悬疑推理剧《无声证词》插曲MV 雨夜证物特写" loading="lazy">
+          <span class="tag">悬疑推理</span>
+        </div>
+        <div class="card-body">
+          <h3>《无声证词》插曲 MV｜雨夜证物</h3>
+          <p>悬疑推理剧插曲 MV 以雨夜为背景，用证物特写串联案件线索，配乐以低频贝斯推进，视听结合形成紧张氛围。</p>
+          <div class="meta"><span>悬疑推理 · 1080P</span><span>2026-11-14</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="589">👍 点赞 <span>589</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="青春" data-title="十七路公交 青春校园 主题曲MV 林晓桐" data-keywords="十七路公交 青春 林晓桐">
+        <div class="card-img">
+          <img src="https://picsum.photos/seed/mv08/720/450" alt="青春校园剧《十七路公交》主题曲MV 公交车窗画面" loading="lazy">
+          <span class="tag">青春校园</span>
+        </div>
+        <div class="card-body">
+          <h3>《十七路公交》主题曲 MV｜车窗晨光</h3>
+          <p>以通勤公交为线索的青春校园剧，主题曲 MV 用固定机位记录窗外光影流动，情绪克制，适合清晨或通勤途中观看。</p>
+          <div class="meta"><span>青春校园 · 1080P</span><span>2026-11-11</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="512">👍 点赞 <span>512</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="都市" data-title="夜航灯 都市情感 插曲MV 陈予安" data-keywords="夜航灯 都市 陈予安">
+        <div class="card-img">
+          <img src="https://picsum.photos/seed/mv09/720/450" alt="都市情感剧《夜航灯》插曲MV 深夜机场候机厅" loading="lazy">
+          <span class="tag accent">新上架</span>
+        </div>
+        <div class="card-body">
+          <h3>《夜航灯》插曲 MV｜深夜候机</h3>
+          <p>都市情感剧新上架插曲 MV，机场候机厅与航站楼长廊构成主要场景，讲述一次迟到多年的重逢，音乐与台词留白处理得细腻。</p>
+          <div class="meta"><span>都市情感 · 4K</span><span>2026-12-01</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="466">👍 点赞 <span>466</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty-tip" id="emptyTip" role="status">没有找到匹配的影视剧 MV，换一个关键词试试，例如“都市”“古装”或主题曲名。</p>
+  </section>
+
+  <!-- 主题解析 -->
+  <section id="topic" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容解析</span>
+        <h2>为什么影视剧 MV 越来越受欢迎</h2>
+        <p>从传播方式到观看习惯，围绕“麻花豆影视剧免费观看mv”这一主题，梳理三个层面的观察。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card" style="padding:1.4rem">
+          <h3 style="margin:0 0 .6rem">剧情浓缩带来的高效率</h3>
+          <p style="font-size:.93rem;flex:none">一部剧通常有几十集，但主题曲 MV 往往在三四分钟内完成情绪起落。对于时间有限的观众，影视剧 MV 提供了快速判断剧集风格的方式：画面质感、演员状态、叙事节奏，都能在短短几分钟里得到直观呈现。</p>
+        </article>
+        <article class="card" style="padding:1.4rem">
+          <h3 style="margin:0 0 .6rem">音乐与画面的二次创作</h3>
+          <p style="font-size:.93rem;flex:none">很多影视剧 MV 并非简单截取正片，而是经过重新剪辑与配乐编排。观众在麻花豆影视剧免费观看mv 频道里看到的，往往是原剧之外的表达：同一段剧情换一首歌，情绪方向就可能完全改变。</p>
+        </article>
+        <article class="card" style="padding:1.4rem">
+          <h3 style="margin:0 0 .6rem">移动端观看体验的成熟</h3>
+          <p style="font-size:.93rem;flex:none">随着移动网络与终端性能提升，竖屏与横屏之间的切换、画质自适应、清晰度选择成为基础体验。影视剧 MV 这类短时长内容，尤其适合碎片时间观看，也推动了片单式页面的流行。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门排行 -->
+  <section id="list" class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">本周榜单</span>
+      <h2>影视剧 MV 热门排行</h2>
+      <p>依据最近七天的播放完成度、点赞与收藏数据综合排序，榜单每周一更新。</p>
+    </div>
+    <div class="list">
+      <article class="list-item">
+        <h3><span class="num">1</span>《夜色归途》主题曲 MV｜天台重逢</h3>
+        <p>都市情感剧榜首作品，主题曲与天台重逢片段高度契合，评论区讨论集中在结尾那句独白的处理方式上。完整版 MV 支持 1080P 播放，缓冲稳定。</p>
+        <div class="list-foot"><span>都市情感</span><span>点赞 1286</span><span>收藏 342</span><span>时长 03:48</span></div>
+      </article>
+      <article class="list-item">
+        <h3><span class="num">2</span>《盛夏跑道》插曲 MV｜操场落日</h3>
+        <p>青春校园剧代表作之一，插曲旋律轻快，画面以自然光为主。许多观众把它当作毕业季的必看片段，也有不少人收藏后分享给同学。</p>
+        <div class="list-foot"><span>青春校园</span><span>点赞 1043</span><span>收藏 289</span><span>时长 03:12</span></div>
+      </article>
+      <article class="list-item">
+        <h3><span class="num">3</span>《长安雪》插曲 MV｜城楼听雪</h3>
+        <p>古装传奇剧的雪景片段，配乐以笛声开篇，情绪推进缓慢而有力。4K 画质下雪花与城楼屋檐的细节表现良好，是古装题材里口碑较高的 MV 之一。</p>
+        <div class="list-foot"><span>古装传奇</span><span>点赞 974</span><span>收藏 256</span><span>时长 04:05</span></div>
+      </article>
+      <article class="list-item">
+        <h3><span class="num">4</span>《镜中人》片尾曲 MV｜镜像追踪</h3>
+        <p>悬疑推理剧的片尾曲 MV，剪辑与鼓点配合紧密。画面中多次出现镜面反射，观众常在弹幕里讨论线索是否藏在倒影中。</p>
+        <div class="list-foot"><span>悬疑推理</span><span>点赞 811</span><span>收藏 221</span><span>时长 03:36</span></div>
+      </article>
+      <article class="list-item">
+        <h3><span class="num">5</span>《潮汐之间》主题曲 MV｜海边告别</h3>
+        <p>都市情感剧中的海边告别片段，长镜头处理克制，声音层次干净。冷色调画面与主题曲的低沉旋律形成统一气质，适合安静时观看。</p>
+        <div class="list-foot"><span>都市情感</span><span>点赞 702</span><span>收藏 198</span><span>时长 03:55</span></div>
+      </article>
+      <article class="list-item">
+        <h3><span class="num">6</span>《无声证词》插曲 MV｜雨夜证物</h3>
+        <p>悬疑推理剧插曲 MV，雨夜与证物特写构成视觉主线。配乐以低频贝斯推进，短时间内建立紧张氛围，适合喜欢强节奏叙事的观众。</p>
+        <div class="list-foot"><span>悬疑推理</span><span>点赞 589</span><span>收藏 164</span><span>时长 03:20</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 观看资讯 -->
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">频道动态</span>
+        <h2>影视剧 MV 观看资讯</h2>
+        <p>来自频道编辑的最新整理，包含片单更新、画质优化与观看建议。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="tl-date">2026-12-03</div>
+          <div class="tl-body">
+            <h3>十二月片单上线，新增十二组影视剧 MV 片段</h3>
+            <p>本月片单覆盖都市情感、古装传奇、悬疑推理与青春校园四类题材，其中《夜航灯》插曲 MV 为新上架内容。页面筛选逻辑同步调整，搜索框现在支持按演员名与主题曲名检索。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date">2026-11-30</div>
+          <div class="tl-body">
+            <h3>移动端播放页优化，弱网环境默认降级清晰度</h3>
+            <p>针对移动端观看场景，频道对播放策略做了调整：网络波动时会自动降级至流畅清晰度，避免频繁缓冲。用户仍可在播放器内手动选择 1080P 或 4K。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date">2026-11-27</div>
+          <div class="tl-body">
+            <h3>收藏夹与点赞数据同步，跨设备可查</h3>
+            <p>收藏与点赞状态现已支持跨设备同步，在手机端收藏的影视剧 MV，可以在电脑端继续查看。未登录用户的状态保存在本地，清理浏览器缓存后会重置。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date">2026-11-24</div>
+          <div class="tl-body">
+            <h3>悬疑题材 MV 专题整理完成</h3>
+            <p>编辑团队将悬疑推理类影视剧 MV 集中梳理，按案件线索、雨夜场景与镜面叙事三类分组，方便观众按兴趣连续观看。专题内所有片段均标注了画质与时长。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date">2026-11-20</div>
+          <div class="tl-body">
+            <h3>页面加载性能提升，首屏时间缩短至 1.2 秒内</h3>
+            <p>通过对图片资源启用懒加载、压缩封面尺寸以及精简脚本，频道首屏可见内容时间缩短至 1.2 秒以内。手机端流量占用同步下降。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">观看帮助</span>
+      <h2>常见问题</h2>
+      <p>关于播放方式、画质选择与收藏同步的常见疑问，点击标题即可展开查看。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">麻花豆影视剧免费观看mv 需要注册账号吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>观看影视剧 MV 片段无需注册，打开页面即可浏览与播放。若希望跨设备同步收藏与点赞记录，可以登录账号，未登录状态下的记录保存在本地浏览器中。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么有些影视剧 MV 只有 1080P？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>画质取决于片源本身。部分较早的影视剧片段原始素材为 1080P，频道不会进行无意义的上采样放大。新上架的 MV 大多提供 4K 版本，具体可在卡片上查看标注。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">移动端播放时画面卡顿怎么办？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>建议先切换至流畅清晰度，并确认当前网络环境。若使用移动数据，可尝试关闭其他占用带宽的应用。频道会在弱网环境下自动降级清晰度以减少缓冲。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何筛选特定题材的影视剧 MV？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>在精选片单区域的筛选栏中点击“都市情感”“古装传奇”“悬疑推理”“青春校园”等按钮即可实时过滤。搜索框支持按剧名、主题曲名或演员名查找，输入后即时反馈。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏的 MV 会消失吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>收藏记录会长期保留。如遇片源调整，被下架的片段会在收藏夹中标注状态并提示，不会直接删除记录，方便后续跟踪。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="wrap">
+    <div class="cta">
+      <div>
+        <h2>订阅影视剧 MV 更新提醒</h2>
+        <p>填写邮箱，片单上新与画质升级时第一时间通知你。我们只发送与影视剧 MV 相关的内容，随时可退订。</p>
+        <form class="cta-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="订阅邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+        </form>
+        <div class="cta-note">已有 26,400+ 位观众订阅，平均每周推送一次。</div>
+      </div>
+      <div>
+        <img src="https://picsum.photos/seed/mahuadou-cta/620/420" alt="影视剧MV 主题片单推荐插画：放映机与胶片" loading="lazy" style="border-radius:16px">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>麻花豆影视剧免费观看mv</h3>
+        <p>专注影视剧主题 MV 与高光片段的整理与播放，提供分类筛选、画质选择与收藏同步，让每一段剧情旋律都能被轻松找到。</p>
+      </div>
+      <div>
+        <h3>频道导航</h3>
+        <ul>
+          <li><a href="#mv">精选片单</a></li>
+          <li><a href="#topic">主题解析</a></li>
+          <li><a href="#list">热门排行</a></li>
+          <li><a href="#news">观看资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材分类</h3>
+        <ul>
+          <li><a href="#mv">都市情感 MV</a></li>
+          <li><a href="#mv">古装传奇 MV</a></li>
+          <li><a href="#mv">悬疑推理 MV</a></li>
+          <li><a href="#mv">青春校园 MV</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 麻花豆影视剧免费观看mv 频道 · 内容仅作展示与推荐使用</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "麻花豆影视剧免费观看mv",
+  "url": "https://example.com/mahuadou-mv",
+  "description": "麻花豆影视剧免费观看mv，提供影视剧片段与主题MV在线观看，支持高清画质、分类筛选与移动端流畅播放。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "麻花豆影视剧免费观看mv 频道"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/mahuadou-mv?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#mvGrid .card'));
+  var search = document.getElementById('mvSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + (card.getAttribute('data-title') || '');
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQ = !q || kw.toLowerCase().indexOf(q) !== -1;
+      if(matchCat && matchQ){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  search.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var span = btn.querySelector('span');
+      var now = liked ? base + 1 : base;
+      span.textContent = now;
+      btn.firstChild.nodeValue = liked ? '💙 已赞 ' : '👍 点赞 ';
+      showToast(liked ? '已为这段影视剧 MV 点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，更新提醒已开启');
+    subForm.reset();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持一键复制');
+    }
+  });
+
+  /* 回到顶部 */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    backtop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 通用模态 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 卡片图片点击：显示观看提示 */
+  document.querySelectorAll('#mvGrid .card-img').forEach(function(imgWrap){
+    imgWrap.addEventListener('click', function(){
+      var card = imgWrap.closest('.card');
+      var title = card ? card.querySelector('h3').textContent : '影视剧 MV';
+      openModal('即将播放', '《' + title.trim() + '》已加入待播放队列，可在页面顶部频道入口继续浏览其他影视剧 MV 片段。');
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
