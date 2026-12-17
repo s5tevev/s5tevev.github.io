@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>泡良探花_泡良探花社情指南_泡良探花生活观察</title>
+<meta name="description" content="泡良探花聚焦都市社交生活观察，提供泡良探花文化解析、真实经验分享与安全理性交往建议，助你在日常交流中保持清醒与真诚。">
+<meta name="keywords" content="泡良探花,泡良探花文化,泡良经验,社交观察,理性交往">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://www.paoliangtanhua.example/">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2f8fb8;
+  --brand-3:#e8f2f8;
+  --ink:#1c2632;
+  --ink-2:#42546b;
+  --line:#d6e2ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --warn:#b4552c;
+  --radius:14px;
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-text-size-adjust:100%;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin:0 auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;padding:.5rem 0;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--brand-2)}
+.nav{margin-left:auto}
+.nav ul{
+  display:flex;gap:.25rem;list-style:none;margin:0;padding:0;
+}
+.nav a{
+  display:block;padding:.5rem .75rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.nav a[aria-current="page"]{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.menu-btn:hover{background:#174a6d}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,#12365a 0%,#1f5f8b 55%,#2f8fb8 100%);
+  color:#fff;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(600px 300px at 85% 10%,rgba(255,255,255,.16),transparent 70%),
+    radial-gradient(500px 400px at 10% 90%,rgba(255,255,255,.10),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+  padding:4.2rem 0 3.6rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.32;margin:0 0 1rem}
+.hero p{font-size:clamp(.98rem,1.6vw,1.08rem);color:#dceaf5;margin:0 0 1.6rem;max-width:34em}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.2em;
+  color:#bfe2f5;border:1px solid rgba(255,255,255,.38);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,background .18s,color .18s,box-shadow .18s;
+}
+.btn-primary{background:#fff;color:var(--brand);box-shadow:0 8px 22px rgba(0,0,0,.16)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 24px 50px rgba(6,25,44,.38);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+
+/* ---------- sections ---------- */
+section{padding:3.2rem 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .6rem;line-height:1.4;
+  position:relative;padding-left:.85rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;
+  border-radius:4px;background:linear-gradient(var(--brand),var(--brand-2));
+}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.alt{background:#fff}
+
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 14px 32px rgba(31,95,139,.14);
+  border-color:#b9d3e6;
+}
+.card h3{margin:.1rem 0 .5rem;font-size:1.05rem;line-height:1.5}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand);
+  background:var(--brand-3);padding:.16rem .6rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* ---------- filters ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;margin-bottom:1.4rem;
+}
+.toolbar label{font-size:.9rem;font-weight:700;color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  width:min(60vw,220px);padding:.55rem .85rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.92rem;color:var(--ink);background:#fbfdff;
+}
+.search-box input:focus{border-color:var(--brand-2);background:#fff}
+.search-box button{
+  padding:.55rem 1rem;border-radius:10px;border:0;background:var(--brand);
+  color:#fff;font-weight:700;font-size:.9rem;cursor:pointer;
+}
+.search-box button:hover{background:#174a6d}
+.hint{width:100%;font-size:.85rem;color:var(--warn);margin:0;display:none}
+.hint.show{display:block}
+
+/* ---------- article list ---------- */
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.post:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(31,95,139,.14)}
+.post img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.post-body{padding:1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.post-body h3{margin:0;font-size:1.03rem;line-height:1.5}
+.post-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.post-meta{
+  display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.82rem;color:#6a7d92;margin-top:auto;padding-top:.6rem;
+  border-top:1px dashed var(--line);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  border-radius:999px;padding:.28rem .7rem;font-size:.82rem;cursor:pointer;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#fff}
+.act.liked{background:#e6f6f1;border-color:#7ac9ae;color:#12705a}
+.act.saved{background:#fdf1e6;border-color:#e2a674;color:#a85b1c}
+.mini-tools{margin-left:auto;display:flex;gap:.4rem}
+
+/* ---------- steps ---------- */
+.steps{counter-reset:step;display:grid;gap:1.1rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;right:.7rem;top:.2rem;font-size:2.6rem;font-weight:800;
+  color:var(--brand-3);line-height:1;
+}
+.step h3{margin:.2rem 0 .5rem;font-size:1rem;position:relative}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);position:relative}
+
+/* ---------- quote / note ---------- */
+.note{
+  background:linear-gradient(120deg,#eef6fb,#ffffff);
+  border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:var(--radius);padding:1.4rem 1.5rem;
+}
+.note h3{margin:0 0 .5rem;font-size:1.05rem}
+.note p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f3f9fd}
+.faq-q .sign{color:var(--brand-2);font-size:1.25rem;line-height:1;transition:transform .2s}
+.faq-item[data-open="true"] .faq-q .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+.faq-item[data-open="true"] .faq-a{display:block}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.65rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#10304d;color:#c6d9e8;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#a9c2d6}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#c6d9e8;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.copy{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;
+  font-size:.84rem;color:#8ea9c0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:700;
+  box-shadow:0 10px 24px rgba(16,48,77,.34);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:#174a6d}
+
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#12324f;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;z-index:90;opacity:0;visibility:hidden;transition:all .25s;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3rem 0 2.6rem}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(16,48,77,.12);
+    display:none;padding:.6rem 4%;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.75rem .9rem;font-size:1rem}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .toolbar{gap:.6rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="泡良探花 首页">泡良<span>探花</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#culture">文化观察</a></li>
+        <li><a href="#stories">精选内容</a></li>
+        <li><a href="#method">方法拆解</a></li>
+        <li><a href="#notes">经验笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">都市社交观察 · 理性交流</span>
+        <h1 id="heroTitle">泡良探花：读懂都市社交里那些真实的相处信号</h1>
+        <p>泡良探花不是技巧清单，而是一套关于观察、倾听与自我边界的长期记录。我们把日常对话、约会节奏、城市生活方式中的细节整理成可复用的经验，让每一次靠近都更真诚、更有分寸。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">浏览精选内容</a>
+          <a class="btn btn-ghost" href="#notes">看经验笔记</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/paoliang-hero/960/660" alt="泡良探花记录的都市夜谈场景，两人在咖啡馆窗边交流" width="960" height="660" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 文化观察 -->
+  <section id="culture" aria-labelledby="cultureTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="cultureTitle">泡良探花视角下的社交文化观察</h2>
+        <p>从城市生活节奏、社交软件生态到线下见面礼仪，泡良探花关注的是关系开始的每一个真实瞬间。我们把观察写成可读的叙事，也保留必要的克制。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">现场笔记</span>
+          <h3>一句开场白之后的三分钟</h3>
+          <p>对话的前三分钟决定了后续氛围。泡良探花建议把注意力放在对方的回应节奏上，而不是急着抛出下一句台词。慢半拍，往往比密集输出更容易建立信任。</p>
+        </article>
+        <article class="card">
+          <span class="tag">城市生活</span>
+          <h3>选地点，比选话题更重要</h3>
+          <p>安静、可停留、彼此都能随时离开的公共场所，是初次见面的最佳选择。泡良探花的经验笔记里，咖啡馆、书店、公园长椅长期占据推荐前列。</p>
+        </article>
+        <article class="card">
+          <span class="tag">边界意识</span>
+          <h3>被拒绝时，体面比坚持更值钱</h3>
+          <p>每一次交流都存在两种结果。尊重对方的沉默、延迟与拒绝，是泡良探花反复强调的底线，也是长期口碑的来源。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选内容 + 筛选 -->
+  <section id="stories" class="alt" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="storiesTitle">泡良探花精选内容</h2>
+        <p>按主题筛选题材，或直接搜索你关心的关键词。所有内容均围绕真实的沟通场景与日常观察展开。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label for="searchInput">搜索</label>
+        <div class="chips" id="chips">
+          <button class="chip active" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="对话" aria-pressed="false">对话</button>
+          <button class="chip" data-cat="约会" aria-pressed="false">约会</button>
+          <button class="chip" data-cat="边界" aria-pressed="false">边界</button>
+          <button class="chip" data-cat="城市" aria-pressed="false">城市</button>
+        </div>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="输入关键词，如：咖啡馆" aria-label="搜索泡良探花内容">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <p class="hint" id="searchHint" role="status">没有找到匹配的内容，试试更换关键词或切换分类。</p>
+      </div>
+
+      <div class="grid g3" id="storyGrid">
+
+        <article class="post" data-cat="对话" data-keywords="开场白 对话 节奏 倾听">
+          <img src="https://picsum.photos/seed/paoliang-a1/640/360" alt="泡良探花对话练习场景，两人隔桌交流并记录要点" width="640" height="360" loading="lazy">
+          <div class="post-body">
+            <h3>开场白之后，如何把对话接住</h3>
+            <p>好的开场并非金句，而是给对方一个容易回应的落点。把提问从"是或否"换成具体细节，对话自然会延长。</p>
+            <div class="post-meta">
+              <span>对话 · 阅读 6 分钟</span>
+              <span class="mini-tools">
+                <button class="act" data-role="like" data-count="128">👍 128</button>
+                <button class="act" data-role="save">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="约会" data-keywords="初次见面 咖啡馆 计划 时间">
+          <img src="https://picsum.photos/seed/paoliang-a2/640/360" alt="泡良探花推荐的初次约会咖啡馆靠窗座位场景" width="640" height="360" loading="lazy">
+          <div class="post-body">
+            <h3>初次见面的九十分钟原则</h3>
+            <p>把第一次见面控制在一小时到九十分钟之间，留出回味空间，也留出下次继续的理由。节奏感来自克制。</p>
+            <div class="post-meta">
+              <span>约会 · 阅读 5 分钟</span>
+              <span class="mini-tools">
+                <button class="act" data-role="like" data-count="96">👍 96</button>
+                <button class="act" data-role="save">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="边界" data-keywords="边界 拒绝 尊重 距离">
+          <img src="https://picsum.photos/seed/paoliang-a3/640/360" alt="泡良探花关于边界的图解，两人保持合适的交流距离" width="640" height="360" loading="lazy">
+          <div class="post-body">
+            <h3>识别"我现在不想聊"的三种信号</h3>
+            <p>回复变短、话题被跳过、时间被推延，都是常见信号。读懂它们，是泡良探花最看重的社交素养之一。</p>
+            <div class="post-meta">
+              <span>边界 · 阅读 4 分钟</span>
+              <span class="mini-tools">
+                <button class="act" data-role="like" data-count="173">👍 173</button>
+                <button class="act" data-role="save">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="城市" data-keywords="城市 夜跑 公园 生活方式">
+          <img src="https://picsum.photos/seed/paoliang-a4/640/360" alt="泡良探花城市观察：傍晚公园步道上的散步人群" width="640" height="360" loading="lazy">
+          <div class="post-body">
+            <h3>城市里最适合慢聊的六个地点</h3>
+            <p>从旧街区的小书店到河岸步道，城市的留白空间往往是关系升温最自然的背景。</p>
+            <div class="post-meta">
+              <span>城市 · 阅读 7 分钟</span>
+              <span class="mini-tools">
+                <button class="act" data-role="like" data-count="88">👍 88</button>
+                <button class="act" data-role="save">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="对话" data-keywords="倾听 提问 回应 复盘">
+          <img src="https://picsum.photos/seed/paoliang-a5/640/360" alt="泡良探花对话复盘记录本与笔放在桌面上" width="640" height="360" loading="lazy">
+          <div class="post-body">
+            <h3>每次交流后的三行复盘</h3>
+            <p>写下对方在意的细节、自己没接住的话题、下一次想了解的事。三行就够，长期坚持会明显提升对话质量。</p>
+            <div class="post-meta">
+              <span>对话 · 阅读 5 分钟</span>
+              <span class="mini-tools">
+                <button class="act" data-role="like" data-count="141">👍 141</button>
+                <button class="act" data-role="save">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="约会" data-keywords="约会 节奏 告别 下次见">
+          <img src="https://picsum.photos/seed/paoliang-a6/640/360" alt="泡良探花约会观察：夜晚街口两人挥手告别的背影" width="640" height="360" loading="lazy">
+          <div class="post-body">
+            <h3>告别时，把下一次说清楚</h3>
+            <p>含糊的"改天再约"常常没有下文。泡良探花的建议是给出具体的时间与方式，让对方可以轻松地接受或拒绝。</p>
+            <div class="post-meta">
+              <span>约会 · 阅读 4 分钟</span>
+              <span class="mini-tools">
+                <button class="act" data-role="like" data-count="117">👍 117</button>
+                <button class="act" data-role="save">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 方法拆解 -->
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="methodTitle">泡良探花方法拆解：四个可执行的动作</h2>
+        <p>把抽象的"会聊天"拆成四个可以练习的动作，每一次交流都能对应到其中一步。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>观察</h3>
+          <p>先看环境再看人。对方的语气、表情、是否频繁看时间，都是比语言更早出现的反馈。</p>
+        </article>
+        <article class="step">
+          <h3>提问</h3>
+          <p>从对方的回答里找下一句。具体、轻量、留有退路的提问，比连珠炮式追问更容易被接受。</p>
+        </article>
+        <article class="step">
+          <h3>回应</h3>
+          <p>复述与共情先于建议。先确认你听懂了，再分享自己的经验，交流才会形成往复。</p>
+        </article>
+        <article class="step">
+          <h3>收束</h3>
+          <p>在气氛最好的时候结束。给对方一个明确的下一步，同时接受任何答案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 经验笔记 + 数据 -->
+  <section id="notes" class="alt" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="notesTitle">泡良探花经验笔记与社区数据</h2>
+        <p>来自长期读者投稿与编辑部整理的真实反馈，呈现都市社交中值得被认真讨论的部分。</p>
+      </div>
+
+      <div class="stats" style="margin-bottom:1.6rem">
+        <div class="stat"><strong>6</strong><span>座城市的线下访谈</span></div>
+        <div class="stat"><strong>1200+</strong><span>篇读者经验投稿</span></div>
+        <div class="stat"><strong>92%</strong><span>读者认为更有分寸感</span></div>
+        <div class="stat"><strong>48h</strong><span>编辑部回复时长</span></div>
+      </div>
+
+      <div class="grid g2">
+        <div class="note">
+          <h3>关于真诚的一则提醒</h3>
+          <p>任何以"套路"为名的方法，一旦脱离尊重就会失效。泡良探花始终认为，能被长期记住的从来不是话术，而是你是否认真对待了那次见面。</p>
+        </div>
+        <div class="note">
+          <h3>关于节奏的一则提醒</h3>
+          <p>关系的推进没有统一步调。比起追赶进度，更重要的是双方是否在同一频率上。慢下来的每一步，都会在之后被证明是有价值的。</p>
+        </div>
+      </div>
+
+      <div class="grid g3" style="margin-top:1.4rem">
+        <article class="card">
+          <span class="tag">读者来信</span>
+          <h3>"我把开场白删掉了一半"</h3>
+          <p>一位读者分享：把自我介绍从三段压缩成两句之后，对方的回复明显变长。少说一点，反而留出了空间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">编辑整理</span>
+          <h3>约会预算的理性安排</h3>
+          <p>把预算花在体验而不是排场上，是泡良探花团队给出的长期建议。舒适、可持续，才能让关系走得稳。</p>
+        </article>
+        <article class="card">
+          <span class="tag">城市调研</span>
+          <h3>工作日的午后更合适</h3>
+          <p>在六个城市的样本中，工作日午后的首次见面反馈最为轻松，双方都不必为晚间行程做额外准备。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">泡良探花常见问答</h2>
+        <p>点击问题即可展开答案，内容基于编辑部与读者长期交流中反复出现的疑问。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">泡良探花强调的核心原则是什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">核心是尊重与观察：先理解对方的反馈，再决定自己的下一步。所有方法都建立在双方自愿、舒适的前提上。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">没有经验，从哪里开始练习？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">从低负担的日常对话开始。和同事、邻居、店员完成一次自然寒暄，记录对方的回应方式，再逐步扩展到更正式的约见。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">线上聊天多久适合转为线下见面？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">当双方已经有过几轮具体话题、对彼此的兴趣范围有基本了解时即可提出。关键是给出清楚的时间地点，并接受对方的不同安排。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">对方态度变冷该怎么处理？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">先降低频率，把选择权交回对方。坦诚问一句是否打扰，然后接受任何答案。停止追问本身，也是一种成熟。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一次见面是否值得继续？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">看三件事：交流是否双向、你是否放松、分别后是否愿意主动再联系。三项里有两项为"是"，通常就值得继续了解。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>泡良探花</h3>
+        <p>一个关注都市社交真实图景的观察与经验分享站点。我们记录对话、约会与城市生活中的细节，倡导理性、真诚、有边界的交往方式。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#culture">文化观察</a></li>
+          <li><a href="#stories">精选内容</a></li>
+          <li><a href="#method">方法拆解</a></li>
+          <li><a href="#notes">经验笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#notes">投稿经验笔记</a></li>
+          <li><a href="#faq">提问与反馈</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 泡良探花 · 都市社交观察站</span>
+      <span>内容仅供交流参考，请遵守公序良俗与相关法律法规</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.paoliangtanhua.example/#website",
+      "url":"https://www.paoliangtanhua.example/",
+      "name":"泡良探花",
+      "description":"泡良探花聚焦都市社交生活观察，提供文化解析、真实经验分享与理性交往建议。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.paoliangtanhua.example/#org",
+      "name":"泡良探花",
+      "url":"https://www.paoliangtanhua.example/",
+      "description":"泡良探花是一个关注都市社交真实图景的观察与经验分享站点。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"泡良探花强调的核心原则是什么？","acceptedAnswer":{"@type":"Answer","text":"核心是尊重与观察：先理解对方的反馈，再决定自己的下一步，所有方法都建立在双方自愿、舒适的前提上。"}},
+        {"@type":"Question","name":"没有经验，从哪里开始练习？","acceptedAnswer":{"@type":"Answer","text":"从低负担的日常对话开始，记录对方的回应方式，再逐步扩展到更正式的约见。"}},
+        {"@type":"Question","name":"线上聊天多久适合转为线下见面？","acceptedAnswer":{"@type":"Answer","text":"当双方已有几轮具体话题、对彼此兴趣范围有基本了解时即可提出，并接受对方的不同安排。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var chips = document.querySelectorAll('#chips .chip');
+  var posts = document.querySelectorAll('#storyGrid .post');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('searchHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(post){
+      var cat = post.getAttribute('data-cat') || '';
+      var kw = (post.getAttribute('data-keywords') || '') + ' ' + post.textContent;
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = (!q) || kw.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && qOk;
+      post.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选内容');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.post .act').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var role = btn.getAttribute('data-role');
+      if(role === 'like'){
+        var liked = btn.classList.toggle('liked');
+        var base = parseInt(btn.getAttribute('data-count'), 10);
+        var cur = liked ? base + 1 : base;
+        btn.textContent = '👍 ' + cur;
+        showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      } else {
+        var saved = btn.classList.toggle('saved');
+        btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入你的收藏' : '已取消收藏');
+      }
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var isOpen = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', isOpen ? 'false' : 'true');
+      q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
